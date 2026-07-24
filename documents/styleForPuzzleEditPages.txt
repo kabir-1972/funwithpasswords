@@ -1,0 +1,66 @@
+<style>
+
+@media (max-width: 1000px){
+    .middleSection{
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 700px) {
+    .leftSectionNavigationBar{
+        margin-left: 0px;
+        width: 250px;
+    }
+
+    .leftSection{
+        width: 0px;
+        overflow-x: hidden;
+        transition: width 0.5s ease;
+        padding: 0;
+        position: fixed;
+        z-index: 1;
+        height: 100%;
+        top: 52px;
+        background: white;
+        max-width: 250px;
+    }
+    .middleSection{
+        margin-left: 1px;
+    }
+    .leftSectionBtn img{
+        display: inline;
+        position: fixed;
+    }
+    .closeBtn:not(.rightSectionContent .closeBtn){
+        display: block;
+    }
+    .rightTwoSections{
+        max-width: 95%;
+        margin: 0 auto;
+    }
+}
+@media (max-width:610px){
+.header-svg{
+    display: none;
+}
+.leftHeader{margin-left: 5%;}
+.badgeInfo{
+    flex-direction: column;
+}
+}
+
+@media (max-width:420px){
+    .headerBadges{
+        display: none!important;
+    }
+    .achievementLists{
+        margin-left: auto;
+        left:0;
+    }
+}
+@media (max-width:500px){
+        .imageAtCenter img{
+        width: 90%;
+    }
+}
+</style>

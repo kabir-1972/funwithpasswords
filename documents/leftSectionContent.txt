@@ -1,0 +1,36 @@
+<div class="conditionDiv">
+<p class="conditionTitle">Custom Condition Prompt</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="customCondition">Write anything in the user condition prompt and select what conditions the passsword needs to satisfy</div>
+<div class="conditions" id="customCharacterMapping">Same as the first, with an additional character mapping</div></div>
+
+<p class="conditionTitle">Positional Conditioning</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="containCharacters">Contains [or cannot contain] a character or a bunch of characters [substring] at a specific position [the start of the substring matches with specified position]</div></div>
+
+<p class="conditionTitle">Vowels and Consonants</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="containVowels">Contains [or cannot contain] Vowels at a specific positions</div>
+<div class="conditions" id="containConsonants">Contains [or cannot contain] Consonants at a specific positions</div>
+<div class="conditions" id="vowelsMoreThanConsonants">Contains vowels [more than, or equal to or less than] consonants</div>
+<div class="conditions" id="oddEvenVowelsConsonants">Contains odd [or even] number of vowels [or consonants]</div></div>
+
+
+<p class="conditionTitle">Character Occurence Limitations</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="notContainCharacterMore">Cannot contain a specific character or a bunch of characters [substring] more [or less] than a specific number of times</div></div>
+
+<p class="conditionTitle">Length of the Password</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="minimumMaximumLength">Password must have a minimum [or maximum] length</div></div>
+
+<p class="conditionTitle">Character Conditioning</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="notContainAnyCaseEnglish">Password cannot contain [or can contain] English alphabets of any case [Small or Capital]</div>
+<div class="conditions" id="camelCase">Password needs to be [or cannot be] in Camel/Snake/Pascal Case</div>
+<div class="conditions" id="numbers">Password cannot contain [or can only contain] numbers</div>
+<div class="conditions" id="specialCharacters">Password cannot contain [or can only contain] special characters</div></div>
+
+<p class="conditionTitle">Image</p><hr class="conditionHR">
+<div class="conditionWrapper">
+<div class="conditions" id="imageConditioning">Password must match conditions based on an Image</div></div>

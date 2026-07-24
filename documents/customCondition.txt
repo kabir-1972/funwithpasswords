@@ -1,0 +1,24 @@
+<h4>Write the Condition Prompt.</h4>
+<p>Write what must be shown to the user to make him understand the condition imposed on the password. Can use a maximum of 450 characters.</p>
+<textarea rows="4" cols="50" id="DescriptionTextarea" class="CustomConditionTextArea">Solve the Riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?</textarea>
+<p id='wordCount'>119/450</p>
+<hr>
+<p>Based on the Condition Prompt, the User must include [or must not include] something in the password. Set those Conditions.</p>
+<p class='instructions'>A maximum length of <span id='number'>50</span> characters is allowed. Using a comma does not split the text in two, like it does for the case of range.</p>
+<input placeholder="Input the word that you want to set the condition upon [max 50 characters]" value="Echo" id="wordToConsider"><p></p>
+<input type="checkbox" name="container" checked>&emsp;Cannot Contain the Character(s)<br>
+<input type="checkbox" name="container">&emsp;Contains the Character(s)<br>
+<h4>Input the range where this condition needs to be imposed.</h4>
+<p class="bordered-corners">Input the range using a hyphen. Using <b>1-</b> means from the first to the end. Using <b>-3</b> means the last 3 positions. Moreover, using <b>0-</b> means the starting of the password and <b>-0</b> means the end of the password. Any other format of input indicates the whole range.</p>
+<p class='instructions'>A maximum length of <span id='number'>50</span> characters is allowed. Cannot start or end with a comma(,)</p>
+<input placeholder="Input the range using a hyphen. Any other format of input indicates the whole range. " value="6-10" id="theRange"><p></p>
+<input type="checkbox" name="position" checked>&emsp;Count positions starting from the beginning of the password<br>
+<input type="checkbox" name="position">&emsp;Count positions starting from the end of the password<br>
+
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<div>
+<p style="line-height: 25px;" id="firstLine">Password <span id='canOrNot'>cannot</span> contain the word [bunch of character(s)] that is an <span id='mark'>answer</span> to the follwing question [or riddle] <span id='withinThePosition'>within the position</span> <span id='mark'>6-10</span> <span id='position'>counted from the beginning of the word</span></p>
+<p id="secondLine">Solve the Riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?</p>
+</div>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('customCondition')">Apply Condition</button></div>

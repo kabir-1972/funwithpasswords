@@ -1,0 +1,15 @@
+<h4>Difference of occurence</h4>
+<input placeholder="Input the difference of occurence [only single value]" type="number" value="2"> 
+<h4>Input the range where this condition needs to be imposed</h4>
+<p class="bordered-corners">Input the range using a hyphen. Using <b>1-</b> means from the first to the end. Using <b>-3</b> means the last 3 positions. Moreover, using <b>0-</b> means the starting of the password and <b>-0</b> means the end of the password. Any other format of input indicates the whole range.</p>
+<input placeholder="Input the range using a hyphen." value="1-5" name="range">
+<p></p>
+<input type="checkbox" name="condition" checked>&emsp;Vowels are more than Consonants<br>
+<input type="checkbox" name="condition">&emsp;Vowels are less than Consonants<br>
+<hr><input type="checkbox" name="condition">&emsp;Vowels and Consonants are in equal amount<br><hr>
+<input type="checkbox" name="position" checked>&emsp;Counted from the Beginning of the Password<br>
+<input type="checkbox" name="position">&emsp;Counted from the End of the Password<br>
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<p>Password must contain <span id='mark'>2</span> <span id='canOrNot'>more Vowels than Consonants</span> <span id='withinThePosition'>within the position</span>  <span id='mark'>1-5</span> <span id='positionOffset'>starting from the beginning</span> of the Password</p>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('vowelsMoreThanConsonants')">Apply Condition</button></div>

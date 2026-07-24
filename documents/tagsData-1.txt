@@ -1,0 +1,110 @@
+
+<h2>A</h2>
+<hr><h4 id='acronym'>acronym</h4>
+<p>An acronym is a type of abbreviation formed from the initial letters of a phrase or a group of words. Each letter in the acronym represents a word, and the acronym is often pronounced as a single word itself. Acronyms are commonly used to simplify long phrases or names, making them easier to remember and use. An Example of using the acronym could be:</p>
+<p id='conditionsContent'>Password must contain the acronym of the organization that is an agency of the United Nations focused on education, science, and culture.</p>
+<p>Or, it might be such that:</p>
+<p id='conditionsContent'>Password cannot contain the acronym of the principal federal investigative agency in the U.S.</p>
+<p>In the first case, the presence of the acronym <span id='mark'>UNESCO</span> requested from the user to be in the password, whereas in the second case, we have the acronym <span id='mark'>FBI</span> not to be included in the password.</p>
+<hr><h4 id='acrostic'>acrostic</h4>
+<p>An acrostic puzzle is a type of word puzzle where the first letter of each line, paragraph, or section spells out a word or message when read vertically. Acrostic puzzles are often used in various forms of puzzles, poetry, and educational exercises. It is basically shown with the help of an image, but you can write it otherwise too. If I show an example:</p>
+<img src="images/tagActivity/acrostic.svg"  style="width:200px">
+<p>and provide clues for filling this four 5-letter words which are:<br>
+The first word is an object that is one of the most important inventions of the civilizations<br>
+The second word defines positioning an object into something.<br>
+The third word denotes a period of time.<br>
+And the fourth is a number written in words.</p>
+<p>When the condition prompt goes as:</p>
+<p id='conditionsContent'>Password must contain the word made up of the letters in the third position of each of the words in the picture.</p>
+<p>In other words, I want the word <span id='mark'>PSGG</span> to be in the password.</p>
+<hr><h4 id='affix-riddle'>affix-riddle</h4>
+<p>An affix riddle is a type of word puzzle where you use prefixes, suffixes, or infixes to transform a word into a new word or phrase, often to solve the riddle. The challenge usually involves understanding how adding or changing these affixes can alter the meaning of the word in a way that fits the clues provided in the riddle. A subtle example can be:</p>
+<p id='conditionsContent'>Password must contain the word that is an answer to the following riddle:<br>
+I am a word of three letters. When you prefix me with a 'G', I am a controller of a passage, with 'H', I mean contempt, with 'L', I lose my punctuality. Who am I?</p>
+<p>Simply to say, the word <span id='mark'>ate</span> is supposed to be in the password.</p>
+<hr><h4 id='algebra'>algebra</h4>
+<p>Algebra is an extremely familiar term with mathematics-lovers. Still to say, in short, algebra is a branch of mathematics that deals with symbols and the rules for manipulating those symbols. So how do you implement algebra in your puzzle? Well you can add an image or write a mathematical equation yourself that may require algebraic manipulation skills. As an example, consider this:
+$$\frac{x+1}{x-1}=5$$
+where the condition prompt says:</p>
+<p id='conditionsContent'>User must include the numerical value of \(50\) times the variable \(x\) in the password.</p>
+<p>Surely, the condition wants the user to write <span id='mark'>\(75\)</span> somewhere in his password. You can extend this as much as you want, show people that you are suffering from know-it-all and prove yourself an algebra-geek. It's entirely upto you.</p>
+<hr><h4 id='alphametic'>alphametic</h4>
+<p>Alphametic is a type of puzzle in which letters are used to represent digits in an arithmetic problem, typically an addition equation. The challenge is to find the correct digit for each letter so that the equation holds true. Let's consider the most famous alphametic puzzle here:</p>
+<p id='conditionsContent'>Consider the alphametic puzzle: <span class='riddle'>SEND+MORE=MONEY</span>Complete the addition, find what number each of the digits resembles to and add the numbers correspondent to MONEY in your password.</p>
+<p>The answer to this puzzle is SEND (9567) + MORE (1085) = MONEY (10652). So you need to include <span id='mark'>10652</span> to your password.</p>
+<hr><h4 id='anagram'>anagram</h4>
+<p>An anagram is a word or phrase formed by rearranging the letters of another word or phrase, using all the original letters exactly once. The resulting anagram must form a meaningful word or phrase. For example, the word "listen" can be rearranged to form the word "silent," making "silent" an anagram of "listen." If I want, I can set a condition like this:</p>
+<p id='conditionsContent'>The password needs to contain an anagram of the word 'password', keeping no vowels in the even position and no consonants at the beginning and the end,</p>
+<p>A number of answers are available here. It might be <span id='mark'>apasswrdo</span> and anything else. You can extend this condition to have case sensitivity or not. For example, Fortune might have ortFune as a valid anagram, but not ortfune, due to case sensitivity. It's all up to you.</p>
+<hr><h4 id='anime'>anime</h4>
+<p>For those, who do not know, anime is a style of animation that originated in Japan and has gained international popularity. You can simply add up simple quizes in the puzzle and expect the user to add the answer to the password as they want. If I manage an example, there could be something like this:</p>
+<p id='conditionsContent'>
+In "Neon Genesis Evangelion," what is the name of the giant mechs piloted by the main characters?<br>
+Add the answer to this question in your puzzle with alternative cases, remove any space if there is, starting with the Capital Case.</p>
+<p>If the user inputs the word <span id='mark'>EvAuNiTs</span> in your password, the guess is correct.</p>
+<hr><h4 id='arrange-puzzle'>arrange-puzzle</h4>
+<p>Arrange Puzzle is a type of puzzle where the objective is to organize or rearrange elements into a specific order or configuration. These puzzles test spatial reasoning, logical thinking, and sometimes pattern recognition. You can create slide image puzzle by adding eight images by your own or submit and image so that we divide that into nine pieces and you choose your eight that is the best fit. It's all upto you.</p>
+<hr><h4 id='astrology'>astrology</h4>
+<p>Astrology is the study of the movements and relative positions of celestial bodies, such as stars and planets, and their influence on human affairs and natural phenomena. Not to be confused with astronomy. Zodiac Matching, Planet Influence, Astrological Riddles, Horoscope Prediction, Birth Chart Puzzle and Compatibility Challenges can be some of the best types of puzzles based on astronomy. One is here:</p>
+<p id='conditionsContent'>Guess the Zodiac Sign and add it to your password.<br>
+<span class='riddle'>I am ruled by the Sun, bright and bold,<br>A lion-hearted spirit, courageous and gold.<br>Creative and fierce, I take the lead,<br>Confidence and charm are my creed.</span></p>
+<p>The solution is <span id='mark'>leo</span>. Check it out.</p>
+<h2>B</h2><hr><h4 id='badminton'>badminton</h4>
+<p>Badminton is a fast-paced racquet sport played by two opposing players (singles) or pairs (doubles), where the objective is to hit a shuttlecock over a net and land it within the opponent's half of the court. Court Strategy Puzzle, Shot Identification, Rules and Scoring Challenges, Movement Patterns, Equipment Matching, Trivia and Facts and Sequence Puzzle can be some of the best puzzles made on badminton. As you can see:</p>
+<p id='conditionsContent'>You are in the back right corner of the court, and your opponent is at the front left near the net. You have an opportunity to make a winning shot. Question:<br>Which shot would be the most strategic to use?
+<span class='riddle'>(A) Clear<br>(B) Smash<br>(C) Drop Shot<br>(D) Drive</span>
+Include the name of the shot to your password.</p>
+<p><span id='mark'>Drop Shot</span> is the way to go.</p>
+<hr><h4 id='baseball'>baseball</h4>
+<p>Baseball is a bat-and-ball sport played between two teams of nine players each, who take turns batting and fielding. Positioning Puzzle, Scorekeeping Challenges, Rule-Based Scenarios, Pitch Selection Puzzle, Trivia and History, Statistics and Sabermetrics and Base Running Strategy are some of the best ways to create puzzles based on baseball.</p>
+<p id='conditionsContent'>
+You are on second base with one out. The batter hits a line drive to left field. The outfielder fields the ball cleanly and quickly throws toward home plate. Question: Should you:
+<span class='riddle'>(A) Run to third base and stop.<br>(B) Run home and try to score.<br>(C) Stay on second base.<br>(D) Tag up and then advance.</span>Include the answer, as it is in the options, in your password.</p>
+<p><span id='mark'>(A) Run to third base and stop.</span> Since the outfielder fields the ball cleanly and throws quickly toward home plate, trying to score would likely result in an out. Advancing to third is the safest option, setting up a potential run-scoring opportunity with the next batter.</p>
+<hr><h4 id='biology'>biology</h4>
+<p>Biology is the scientific study of life and living organisms. It explores various aspects of life, including the structure, function, growth, evolution, and interactions of organisms. To include questions on biology, you can simply add an answer based on biological science or any other applied science fields related to it, like pharmacy, biochemistry or medicine and necessary tags as you want. A simple example could be:</p>
+<p id='conditionsContent'>Position the word that is the scientific name of human, without any space, from position 3 to the end.</p>
+<p>If the user adds the word <span id='mark'>homosapiens</span> in the password with proper positioning, then you are good to go.</p>
+<hr><h4 id='botany'>botany</h4>
+<p>Botany is the scientific study of plants. It encompasses a wide range of topics related to plant life, including their structure, function, growth, reproduction, and ecology. To create puzzles based on this tag, you can add questions based on botany and add a condition to include the answer to the puzzle, or not include that too. Here's is an attempt I must show:</p>
+<p id='conditionsContent'>What's the branch of botany that explores the relationships between plants and human cultures, including traditional uses of plants for medicine, food, and rituals?</p>
+<p>If the user inputs the word <span id='mark'>ethnobotany</span> in your password, the guess is correct.</p>
+<hr><h4 id='buddhism'>buddhism</h4>
+<p>Buddhism is a spiritual tradition and philosophy founded by Siddhartha Gautama (the Buddha) in the 5th century BCE. 
+Symbol Identification, Teachings and Concepts, Quote Completion, Chronology Challenge, Meditation Puzzles, Journey to Enlightenment and Cultural Trivia might be some of the ways to go.</p>
+<p id='conditionsContent'>Insert the word in your password that is to be placed to complete the Four Noble Truths of Buddhism:
+<span class='riddle'>The truth of __________.<br>The truth of the origin of __________.<br>The truth of the cessation of __________.<br>The truth of the path to the cessation of __________.</span></p>
+<p>The word is <span id='mark'>suffering</span> for sure.</p>
+<h2>C</h2><hr><h4 id='calculation-puzzle'>calculation-puzzle</h4>
+<p>Calculation-based puzzles are puzzles that require mathematical operations or numerical reasoning to solve. They involve using arithmetic, logic, or mathematical principles to reach a solution. Some of the best calculation puzzles include <a href="https://en.wikipedia.org/wiki/Sudoku">sudoku</a>, <a href="https://en.wikipedia.org/wiki/Kakuro">kakuro</a>, <a href="https://en.wikipedia.org/wiki/KenKen">kenken</a>, <a href="https://en.wikipedia.org/wiki/Nonogram">nonograms</a>, <a href="https://en.wikipedia.org/wiki/Magic_square">magic squares</a>, logic-puzzles with arithmetic and math crosswords etc. To add a simple example, I can have this in my puzzle for show:</p>
+<p id="conditionsContent">Password must contain any combination of digits [1-9], without any repetition, maximum of 4, that when undergoes alternating sum, must produce a result of 3. An alternating sum is the method of summing up the digits of odd and even positions and then subtract the odd one from the even.</p>
+<p>There lies numerous answers to this, if I choose one, it could be <span id='mark'>5321</span>. But there is no surety that the user would input this number exactly, since there are 176 such cases found. For that to prevent, you can set additional conditions, like the number is divisible by 5, or the consider the largest 4-digit number possible, anything you want.</p>
+<hr><h4 id='chemistry'>chemistry</h4>
+<p>Chemistry is the branch of science that studies the composition, structure, properties, and reactions of matter. It explores how substances interact, combine, and change to form new substances. If you want, you can set a puzzle related to chemistry based on this:</p>
+<p id='conditionsContent'>
+Include the answer to this riddle as the ending of your password:<br>
+<span class="riddle">"I am an element that's quite rare,<br>
+Named after the sun's fiery glare.<br>
+With atomic number less but closest to Uranium,<br>
+In nuclear phyiscs, I am being produced by Radium.<br>
+What am I?"</span></p>
+<p>Hello, this is me, <span id='mark'>Radon</span>.</p>
+<hr><h4 id='chess'>chess</h4>
+<p>If I now, start describing chess, chess-lovers may try to snipe me with a rifle. But still, for the newbies, I must write a few lines: Chess is a classic strategy board game played between two players. The game is known for its deep strategic elements and complex gameplay.</p>
+<p>So, how can you implement a condition on these? You can add pictures, move pieces along certain direction to find the best possible solution of the game, create a position setup and ask the user if all the pieces are set up correctly. That shall help you create this puzzle.</p>
+<hr><h4 id='christianity'>christianity</h4>
+<p>Christianity is a major world religion based on the life, teachings, death, and resurrection of Jesus Christ. Scripture Puzzles, Biblical Characters, Events Timeline, Symbol Identification, Parable Challenges, Sacrament Match and Saints and Martyrs can be some of the best ways to make this sort of puzzles.</p>
+<p id='conditionsContent'>A man is attacked by robbers and left half-dead on the road. Several people pass by without helping, but one outsider stops to care for him, showing compassion and kindness. Which parable does this describe?
+<span class='riddle'>(A) The Prodigal Son<br>(B) The Good Samaritan<br>(C) The Sower and the Seeds<br>(D) The Lost Sheep</span></p>
+<p>If you are reasonable, the answer is <span id='mark'>The Good Samaritan</span>, that is to be included in the password.</p>
+<hr><h4 id='cinema'>cinema</h4>
+<p>Cinema, also known as the film or movie industry, is a form of visual storytelling that combines moving images and sound to entertain, inform, or provoke thought in audiences. It is one of the most popular tags in this website, and perhaps one of my most favorite ones. In order to use it as a tag, you can capture film-cuts and add it as an image here, quote a famous dialogue here or can furthermore, give clues regarding a film and let the user guess the name. An example might be shown as:</p>
+<p id='conditionsContent'>
+A Sicilian Don, renowned as a respectable man, suddenly faces a harsh turn in his life over a gangster regime. Being kept on waiting on what to come next, he prematurely sees a long-suppressed vengeance to ensnare his family that eventually turns his youngest son Michael into his strongest ally.<br>
+Add the name of the film that matches the above description, as it is, in lower cases, in your password.</p>
+<p>As most of you might have anticipated, I expect the word <span id='mark'>the godfather</span> to be anywhere in the password.</p>
+<hr><h4 id='cipher'>cipher</h4>
+<p>A cipher is a method used to encrypt (encode) and decrypt (decode) information to keep it secure from unauthorized access. Ciphers use algorithms that transform plaintext (readable text) into ciphertext (scrambled text) to make it unreadable without the correct key. To learn more about ciphers, you can look at the <a href="https://en.wikipedia.org/wiki/Cipher">wikipedia page</a>. Cipher is by far the most efficient puzzle to add to a password, with the example like:</p>
+<p id='conditionsContent'>Decode the third word from the following ciphered text and add it to your password:<br>
+Errd rd Txrxxj dznjurxq pxc jxf.</p>
+<p>The deciphered word is <span id='mark'>Johnny</span>, that is to be in the password.</p>

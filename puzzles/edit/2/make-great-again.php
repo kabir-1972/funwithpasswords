@@ -1,0 +1,1 @@
+<?php $parent=dirname(dirname(dirname(getcwd())));require $parent."/printPuzzleEditFromServer.php";?>

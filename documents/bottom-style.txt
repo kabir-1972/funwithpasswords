@@ -1,0 +1,8 @@
+<style>#companyimg{margin:auto} 
+#footerlinks a { color: antiquewhite; text-decoration: none; font-size: 12px;}
+.icons path:hover{fill: aqua;}
+.left {padding:5px;text-align: center; float: left; width: 33%;}.main {padding: 5px; text-align: center;float: left;width: 28%;}.right {padding: 5px; text-align: center; float: left; width: 39%;}
+@media screen and (max-width: 750px) {#companyimg{ width:50px; height:70px;} .left, .main, .right {width: 100%; background:#171717; padding:5px 0px 5px 0px}#footerdiv{display: inline !important;}}
+@media screen and (max-width: 850px) {#operation{display: none!important;} #showoperation{display: block!important;} #operationsNext{display:block!important} #operationsNext{width:0px} }
+@media screen and (min-width: 850px) {#hideout{opacity: 1!important;} #showoperation{display:none!important;} #operation{display: block!important;} #operationsNext{display:none!important}}
+</style>

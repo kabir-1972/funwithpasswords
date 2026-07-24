@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 26.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 96.9 96.9" style="enable-background:new 0 0 96.9 96.9;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;}
+	.st1{fill:#00B392;}
+	.st2{fill:#FFFFFF;}
+	.st3{fill:none;stroke:#00B392;stroke-width:0.9137;stroke-miterlimit:10;}
+	.st4{fill:#00B392;stroke:#00B392;stroke-width:0.7504;stroke-miterlimit:10;}
+	.st5{fill:#FFFFFF;stroke:#00B392;stroke-width:0.7504;stroke-miterlimit:10;}
+	.st6{fill:url(#SVGID_1_);stroke:#00B392;stroke-width:1.0006;stroke-miterlimit:10;}
+</style>
+<pattern  y="96.9" width="12" height="12" patternUnits="userSpaceOnUse" id="SVGID_0000013781169319655538701" viewBox="0 -12 12 12" style="overflow:visible;">
+	<g>
+		<rect y="-12" class="st0" width="12" height="12"/>
+		<g>
+			<rect y="-12" class="st0" width="12" height="12"/>
+			<g>
+				<rect y="-12" class="st0" width="12" height="12"/>
+				<g>
+					<rect y="-12" class="st0" width="12" height="12"/>
+					<rect y="-6" class="st1" width="6" height="6"/>
+					<rect x="6" y="-12" class="st1" width="6" height="6"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</pattern>
+<rect class="st2" width="96" height="96"/>
+<polygon class="st3" points="96.5,83.1 96.5,14.2 96.5,14.2 83.1,0.5 83.1,0.5 14,0.5 14,0.5 0.5,14.2 0.5,83.2 13.8,96.5 
+	83.2,96.5 "/>
+<g>
+	<path class="st4" d="M65.4,5.9H32.1c-0.5,0-0.7,0.6-0.4,0.9l16.7,16.7L65.5,6.4C65.8,6.3,65.7,5.9,65.4,5.9z"/>
+	<path class="st5" d="M66.1,5.9L48.5,23.6l24.9,24.9l17.2-17.2c0.2-0.2,0.2-0.6,0-0.8L66.1,5.9L66.1,5.9z"/>
+	<path class="st4" d="M91,66.1V32.3c0-0.5-0.6-0.8-1-0.4L73.4,48.5L91,66.1z"/>
+	<path class="st5" d="M48.5,23.6L30.9,6l0,0L6.3,30.6c-0.2,0.2-0.2,0.5,0,0.7l17.3,17.3L48.5,23.6z"/>
+	<pattern  id="SVGID_1_" xlink:href="#SVGID_0000013781169319655538701" patternTransform="matrix(1 0 0 -1 -191.5 -33125.4883)">
+	</pattern>
+	<polygon class="st6" points="48.5,73.7 73.5,48.7 48.5,23.7 23.5,48.7 	"/>
+	<path class="st5" d="M48.5,73.4L66,90.9c0.1,0.1,0.2,0.1,0.3,0l24.8-24.8L73.5,48.5L48.5,73.4z"/>
+	<path class="st4" d="M6,32v33c0,0.4,0.5,0.7,0.8,0.3l16.8-16.8L6.8,31.7C6.5,31.4,6,31.6,6,32z"/>
+	<path class="st5" d="M23.6,48.5L6.3,65.8c-0.2,0.2-0.2,0.5,0,0.7l24.4,24.4c0.1,0.1,0.2,0.1,0.3,0l17.5-17.5L23.6,48.5z"/>
+	<path class="st4" d="M31.4,91h34.2c0.2,0,0.3-0.2,0.1-0.3L48.5,73.4L31.3,90.7C31.1,90.8,31.2,91,31.4,91z"/>
+</g>
+</svg>

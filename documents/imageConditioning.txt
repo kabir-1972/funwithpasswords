@@ -1,0 +1,34 @@
+
+<div class="imageClass">
+<h4>Upload an image</h4>
+<label for="file-upload" class="custom-file-upload">Choose Image</label>
+<input id="file-upload" type="file" accept=".jpeg, .jpg, .png"/>
+<span id="file-selected">No file selected. An image from our server is chosen. </span>
+<p class="instructions">Max image size is 6 MB. Every format of image files is allowed.</p>
+</div>
+<div style="clear:both"></div>
+<p class="image-upload-error"></p>
+<img src="/puzzleImage.jpg" class="userImage">
+<h4>Write the Condition Prompt.</h4>
+<p>Write what must be shown to the user to make him understand the condition imposed on the password. Can use a maximum of 450 characters.</p>
+<textarea rows="4" cols="50" id="DescriptionTextarea" class="ImageConditioningTextArea">Solve the Riddle from the Icons of the Image:
+Neither do I cure all ailments, nor am I a part of carnage,
+Simply what I do is remove every query from the image.
+What am I?</textarea>
+<p id='wordCount'>171/450</p><hr>
+<p>Based on the Condition Prompt, the User must include [or must not include] something in the password. Set those Conditions.</p>
+<input placeholder="Input the word that you want to set the condition upon [max 50 characters]" value="Clojure" id="wordToConsider"><p></p>
+<input type="checkbox" name="container">&emsp;Cannot Contain the Word<br>
+<input type="checkbox" name="container" checked>&emsp;Contains the Word<br><hr>
+<input type="checkbox" name="position" checked>&emsp;Count the Position from the Beginning of the Password<br>
+<input type="checkbox" name="position">&emsp;Count the Position from the End of the Password<br>
+<h4>Input the range where this condition needs to be imposed.</h4>
+<p class="bordered-corners">Input the range using a hyphen. Using <b>1-</b> means from the first to the end. Using <b>-3</b> means the last 3 positions. Moreover, using <b>0-</b> means the starting of the password and <b>-0</b> means the end of the password. Any other format of input indicates the whole range.</p>
+<input placeholder="Input the range using a hyphen. Any other format of input indicates the whole range. " value="6-10" id="theRange"><hr>
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<div>
+<p style="line-height: 25px;" id="firstLine">Password <span id='canOrNot'>needs to</span> contain the word that is an <span id='mark'>answer</span> to the follwing question [or riddle] <span id='withinThePosition'>within the position</span> <span id='mark'>6-10</span> <span id='position'>counted from the beginning of the password</span>.</p>
+<p id="secondLine">Solve the Riddle from the Icons of the Image: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?</p>
+</div>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('imageConditioning')">Apply Condition</button></div>

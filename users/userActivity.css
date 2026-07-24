@@ -1,0 +1,237 @@
+.profileTitle{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.profileTitle div{
+    margin-left: auto;
+}
+.profileTitle a{
+    color: chocolate!important;
+    font-weight: 500;
+}
+
+.profileRightLinks{
+    position: sticky;
+    top: 60px;
+    align-self: flex-start;
+    z-index: 3;
+}
+.profileRightLinks a{
+    display: block;
+    padding: 3px 15px;
+    font-weight: 600;
+    margin: 5px 0;
+    border-radius: 10px;
+}
+.profileRightLinks a:hover{
+    background:darkseagreen;
+}
+.profileRightLinks a.active{
+    background: darkseagreen;
+}
+.activityTop{
+    display: flex;
+    gap:10px;
+    flex-wrap: wrap;
+}
+.activityTop>div{
+    flex: 1;
+    border: solid 1px darkgray;
+    padding: 0px 10px;
+    border-radius: 5px;
+    min-width: 240px;
+}
+.profileLeft{
+    flex:1
+}
+.activityTop h3{
+    margin: 10px 0 10px 0;
+}
+.xpFlex{
+    display: flex;
+    gap:10px
+}
+.xpFlex>#number{
+    font-size: 20px;
+    font-weight: 600;
+}
+.xpFlex>img{
+    width:20px
+}
+.chart{
+    display: flex;
+    gap:5px;
+    align-items: flex-end;
+    justify-content: flex-end;
+    height:140px;
+}
+.bar{
+    background: #18864B;
+    width:12px;
+}
+.barData>div:nth-child(2){
+    font-size: 11px;
+    margin-top: 6px;
+}
+.barData div:first-of-type{
+    margin: auto;
+}
+.xpGraph>svg:nth-child(2){
+    position: relative;
+    top: 111px;
+    left: 40px;
+}
+.xpGraph>svg:nth-child(3){
+    position: relative;
+}
+.chartMark{
+    position: relative;
+    top: -18px;
+    margin-right: 5px;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+}
+.chartMark>#number{
+    flex:1;
+    font-weight: 700;
+}
+.badgeDiv{
+    display: flex;
+    gap:10px;
+    margin: 10px auto;
+}
+.badgeSpan{
+    flex:1;
+    display: flex;
+}
+.badgeSpan>#number{
+    margin-left: auto;
+    display: flex;
+    align-self: center;
+}
+.badgeSpan img{
+    width:15px
+}
+.badgeDiv>.badgeSpan:first-of-type {
+    padding: 3px 10px;
+    background: #CCA37F60;
+    border-radius: 5px;
+    border: solid 1px #CCA37F;
+}
+
+.badgeDiv>.badgeSpan:nth-of-type(2) {
+    padding: 3px 10px;
+    background: #A9ADB160;
+    border-radius: 5px;
+    border: solid 1px #A9ADB160;
+}
+
+.badgeDiv>.badgeSpan:nth-of-type(3) {
+    padding: 3px 10px;
+    background: #D6A10060;
+    border-radius: 5px;
+    border: solid 1px #D6A100;
+}
+
+.activityBadges{
+    display: flex;
+    flex-direction: column;
+    height: 50%;
+    margin-top: 40px;
+    gap:10px;
+}
+
+.badgeWrapper{
+    display: flex;
+    flex-direction: column;
+    gap:10px;
+    margin-bottom: 10px;
+}
+.badgeWrapper>.badgeInfo{
+    font-size: 12px;
+}
+
+.contributionWrapper{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    border-radius: 5px;
+}
+.postDivs{
+    gap: 20px;
+    display: flex;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.postWrapper{
+    flex:1;
+    border: solid 1px #00000060;
+    border-radius: 10px;
+    min-width: 322px;
+}
+.postTitle{
+    display: flex;
+    align-items: baseline;
+    gap:10px;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+.postButtons{
+    margin-left: auto;
+    display: flex;
+    gap:5px;
+    border: solid 1px #00000060;
+    padding: 3px 5px;
+    border-radius: 5px;
+    font-size: 11px;
+    align-items: baseline;
+    position: relative;
+    top: -2px;
+}
+.activeButton{
+    background: #00000030;
+    font-weight: 800;
+}
+.postButtons>span{
+    border-radius: 5px;
+    padding: 2px 5px;
+}
+.postButtons>span:hover{
+    background: #00000030;
+    cursor: pointer;
+}
+.postContents>div{
+    border-top: solid 1px #a19e9e;
+}
+.tagsData>.tagsElement{
+    border-top: solid 1px #00000030;
+}
+.tagsData>.postInfo{
+    border-top: solid 1px #00000030;
+}
+.postTitle a{
+    margin-left: auto;
+    font-weight: 600;
+}
+
+.profileRightLinks::-webkit-scrollbar {
+    width: 12px;
+}
+
+.profileRightLinks::-webkit-scrollbar-track {
+    background: #e0f2e9; 
+    border-radius: 10px;
+}
+
+
+.profileRightLinks::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #4caf50, #81c784);
+    border-radius: 10px;
+    border: 2px solid #e0f2e9;
+}
+
+.profileRightLinks::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #388e3c, #66bb6a);
+}

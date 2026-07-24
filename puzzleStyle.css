@@ -1,0 +1,1256 @@
+body{
+    font-family: Catamaran;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    background-attachment: fixed;
+    background-image: /*url(img/site-background-image.svg?v=c0585d868bdd),*/
+    linear-gradient(to bottom, #fffed6 0, #bbba9e 270px, #2dbab4 900px);
+    overflow-x: hidden;
+
+}
+a:not([id="footerlinks"]){
+    text-decoration: none;
+    color:black;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: #171717;
+    z-index: 2;
+    position: fixed;
+    top: 0;
+}
+
+.rightHeader {
+    flex: 0 0 30%;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+}
+.leftHeader{
+    flex: 0 0 22%;
+    margin-left: 10%;
+}
+.rightHeaderContent{
+    display: flex;
+    font-weight: 700;
+}
+.rightHeaderLinks{
+    display: block;
+    padding:13px
+}
+
+.rightHeaderLinks:hover{
+    background: #000000;
+    
+}
+.middleHeader {
+    flex: 0 0 30%;}
+
+.headerImages {
+    display: flex;
+    gap: 10px;
+}
+
+img {
+    display: block;
+}
+.logo-svg{
+    max-width: 3.5vh;
+    padding: 10px;
+}
+
+.header-svg{
+    max-width: 20vh;
+}
+.bunchOfSections{
+    display: flex;
+    min-height: 100vh;
+    margin-top: 100px;
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.leftSection{
+    flex:2;
+    max-width: 300px;
+    padding-right: 0;
+    position: sticky;
+    top: 70px;
+    align-self: flex-start;
+}
+.leftSection a{
+    margin-top: 3px;
+    display: block;
+    padding: 5px 5px;
+    margin-left: 30px;
+    font-size: 13px;
+    border-radius: 5px 0 0 5px;
+}
+.leftSection #active{
+    background: #E5EAE3;
+    font-weight: 600;
+}
+
+.leftSection a:hover{
+    background: #E5EAE3;
+
+}
+.leftSectionNavigationBar{
+    margin-left: 100px;
+    width:200px;
+}
+
+.leftSectionPuzzleControls p{
+    font-size: 14px;
+}
+
+.middleSection{
+    flex:1;
+    padding: 0px 10px;
+    display: flex;
+}
+
+.rightSection{
+    flex: 0.7;
+    margin: 0px 10px;
+    max-width: 380px;
+}
+
+.rightTwoSections{
+    display: flex;
+    gap:10px;
+    flex:1;
+    background: white;
+    border-radius: 5px 5px 0 0;
+    margin-right: 20px;
+}
+.leftSectionBtn img{
+    cursor: pointer;
+    display: none;
+}
+
+.leftLinks span{
+    margin: 0 5px;
+}
+
+.closeBtn{
+    padding: 0px 4px;
+    background: rgb(255, 76, 76);
+    font-family: "Font Awesome 6 Free";
+    font-size: 25px;
+    margin: 10px 0px;
+    float: right;
+    display: none;
+}
+.closeBtn:hover{
+    cursor: pointer;
+}
+
+.middleLeftSection h1{
+    margin-left: 10px;
+}
+.middleRightSection img{
+    width: 40px;
+}
+.middleTopSection {
+    display: flex;
+    gap:25px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+}
+.score{
+    font-size: 25px;
+    font-weight: 800;
+    max-width: fit-content;
+    margin: 10px auto;
+}
+
+#number{
+    font-family: Lato;
+}
+
+.middleRightSection{
+    min-width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    align-self: flex-start;
+    margin-top: 50px;
+}
+.middleLeftSection{
+    position: relative;
+    flex: 1;
+}
+.puzzleDataTrio{
+    max-width: fit-content;
+    font-size: 12.5px;
+    display: flex;
+    gap:10px;
+    margin-left: auto;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+.description{
+    min-height: 70px;
+}
+
+.profile{
+    display: flex;
+}
+
+.profileImage{
+    flex:3;
+}
+.profileImage img{
+    width:60px!important;
+    margin: auto!important;
+}
+.profileContent{
+    display: flex;
+    padding: 5px 10px;
+    max-width: fit-content;
+    border-radius: 5px;
+    background: aliceblue;
+    gap:10px;
+    margin-left: auto;
+    flex:1;
+}
+
+.profileBadges{
+    display: flex;
+    gap:5px;
+    font-variation-settings: "slnt" 0, "wght" 800;
+    color:#313942;
+}
+.profileBadges img{
+    width:12px;
+}
+.profileBadges div{
+    align-items: center;
+    gap: 5px;
+    display: flex;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.profileDataInPuzzle p{
+    margin:0 0 3px 0;
+    font-weight: 800;
+    color:#313942;
+}
+.profileImageInPuzzle{
+    width: 60px;
+}
+.profile{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.puzzleTime{
+    font-weight: 400 !important;
+    font-size: 12px;
+    margin-top: 5px !important;
+}
+.saveIcon:hover{
+    cursor: pointer;
+}
+.tag{
+    font-weight: 800;
+    font-size: 11px;
+    padding: 3px 5px;
+    background: #BEE1F3;
+    border-radius: 5px;
+    color: navy;
+    white-space: nowrap;
+}
+.puzzleTags{
+    display: flex;
+    flex-wrap: wrap;
+    gap:5px;
+    position: relative;
+}
+.tagDiv{
+    position: absolute;
+    top: 30px;
+    background: aliceblue;
+    padding: 10px;
+    border: solid 2px #3139425e;
+    border-radius: 5px;
+    z-index: 2;
+    max-width: 240px;
+}
+.tagInfo{
+    display: flex;
+    font-size: 12px;
+}
+.tagInfo>span:nth-of-type(2){
+    margin-left: auto;
+}
+.tagDescription{
+    font-size: 11px;
+    min-height: 60px;
+    font-weight: 500;
+}
+
+.tagButton button{
+    padding: 5px;
+    font-size: 11px;
+    font-weight: 500;
+    border-radius: 5px;
+    font-family: Catamaran;
+    display: flex;
+    gap:5px;
+    align-items: center;
+    justify-content: center;
+    border: solid 1px #00000060;
+    cursor: pointer;
+}
+
+.tagButton{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.tagButton>button:first-of-type{
+    background: beige;
+}
+
+.tagDivSquare{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-left: solid 2px #3139425e;
+    border-top: solid 2px #3139425e;
+    transform: rotate(45deg);
+    top: 3px;
+    left: 44%;
+    background: aliceblue;
+}
+
+.tagDivSquareCapsule{
+    position: absolute;
+    min-width: 100%;
+    min-height: 12px;
+    top: -12px;
+    left: 0;
+}
+
+
+.puzzleOptions{
+    display: flex;
+    min-width: 30%;
+    font-size: 12px;
+    gap:10px;
+    opacity: 1;
+    align-items: center;
+    flex:1;
+}
+.puzzleOptions a{
+    cursor: pointer;
+}
+.puzzleOptions a:hover{
+    color:cadetblue;
+}
+
+.profileImageInPuzzle>img{
+    width:60px;
+}
+.voteUp, .voteDown{
+    cursor: pointer;
+}
+.notification{
+    position: fixed;
+    max-width: 350px;
+    min-width: 220px;
+    margin: auto;
+    left: 50%;
+    z-index: 5;
+    transform: translate(-50%, -50%);
+    align-items: center;
+    gap:5px;
+    border-radius: 5px;
+    background: #EEF7F2;
+    padding: 3px 5px;
+    border: solid 1px #0c520c;
+    display: none;
+    top:-50%;
+    transition: all 0.3s ease-out;
+
+}
+
+.notificationBody{
+    font-size: 12px;
+}
+
+.crossBtn{
+    width:20px;
+    height: 20px;
+    cursor: pointer;
+    margin-left: auto;
+    margin-top: 1px;
+}
+.rightSection h4{
+    font-size: 13px;
+    font-weight: 400;
+    display: block;
+    padding: 3px 5px;
+    border: solid 1px brown;
+    background: #fbf6ee;
+    border-right: none;
+    border-left: none;
+    text-align: center;
+
+}
+.puzzles{
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    font-size: 12px;
+    align-items: center;
+}
+.puzzleContainer{
+    border-radius: 5px 5px;
+    border: solid 1px #00000060;
+}
+
+.puzzleContainer .puzzles:not(:first-of-type){
+    border-top: solid 1px #00000050;
+}
+.puzzleDate{
+    font-size: 12px;
+    margin-left: auto;
+    margin-right: 10px;
+}
+.puzzles a:not(.tagFooter a){
+    display: block;
+    font-weight: 600;
+}
+.dataTitle{
+    margin: 10px 0 0 0;
+    display: flex;
+    gap: 20px;
+    font-size: 12px;
+    flex-wrap: wrap;
+    align-items: baseline;
+}
+.smallScore{
+    border: solid 1px green;
+    background: #00ff0040;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.minusScore{
+    border: solid 1px red;
+    background: #ff000040;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+.largeScore{
+    border: solid 1px #0ef3a0;
+    background: #0ef3a058;
+    padding: 2px 6px;
+    border-radius: 4px;   
+}
+
+.lessHard{
+    border: solid 1px orangered;
+    background: #ff450080;
+    padding: 2px 6px;
+    border-radius: 4px;   
+}
+
+.muchHard{
+    border: solid 1px #f54141;
+    background: #f54141d0;
+    padding: 2px 6px;
+    border-radius: 4px;   
+}
+.neutral{
+    border: solid 1px lightblue;
+    background: aliceblue;
+    padding: 2px 6px;
+    border-radius: 4px;   
+}
+
+.lowerRightHeader{
+    border: solid 1px navy!important;
+    border-right: none!important;
+    border-left: none!important;
+    background: aliceblue!important;
+}
+
+.addCommentSpan{
+    color:navy;
+    display: inline-block;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.addComment:disabled,.editCommentFinal:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.addCommentSpan:hover{
+    color: saddlebrown;
+}
+.commentBox {
+    display: none;
+}
+
+.commentBox textarea{
+    border: solid 1px navy;
+    border-radius: 3px;
+    background: aliceblue;
+    resize: vertical;
+    width: 80%;
+    height: 100px;
+    font-family: Catamaran;
+    font-size: 13px;
+}
+
+.commentBox textarea:focus{
+    outline: none;
+    border: solid 1px saddlebrown;
+}
+.commentButtons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.commentBox{
+    display: flex;
+    gap: 10px;
+}
+.addComment,.editCommentFinal{
+    background: #3a3a8a;
+    border-radius: 5px;
+    padding: 10px 16px;
+    font-family: Catamaran;
+    border:none;
+    color: white;
+    font-size: 13px;
+    white-space: nowrap;
+}
+.cancelComment{
+    border-radius: 5px;
+    font-family: Catamaran;
+    border:none;
+    color: #3a3a8a;
+    font-size: 13px;
+}
+.addComment,.cancelComment,.editCommentFinal{
+    cursor: pointer;
+}
+.addComment:hover,.editCommentFinal:hover{
+    color:white;
+    background: #272760;
+}
+.commentArea{
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.cmntVoteFlag{
+    display: flex;
+    flex-direction: column;
+}
+.userComment{
+    display: flex;
+    gap: 10px;
+    border-top: solid 1px lightslategray;
+    padding: 3px;
+}
+.userComment:last-of-type{
+    border-bottom: solid 1px lightslategray;
+}
+.cmntVoteFlag button{
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+.cmntVoteFlag path{
+    fill: #31394250;
+}
+.upvoteComment:hover,.upvoteFlag:hover{
+    fill:#313942;
+    cursor: pointer;
+}
+.commentScore{
+    min-width: 5px;
+    font-family: Lato;
+}
+.commentAuthor{
+    background: #b1eee3;
+    padding: 1px 5px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.commentDate{
+    color:lightslategray;
+    margin: 0 5px;
+}
+.commentAuthorHyphen{
+    color:blueviolet;
+}
+
+.commentEdit svg{
+    position: relative;
+    top: 3px;
+}
+.editComment,.deleteComment{
+    cursor: pointer;
+    margin: 0 5px;
+
+}
+.deleteComment{
+    color: #ff1882;
+}
+.commentInstructions{
+    font-size: 12px;
+    color: #3a3a8a;
+    font-family: 'Lato';
+    font-weight: 700;
+}
+.commentContainer{
+    display: none;
+}
+
+
+.passwordContent{
+    margin: auto;
+    width:226px;
+}
+
+.passwordContent input{
+    border: solid 1px sienna;
+    outline: none;
+    border-radius: 3px;
+
+    padding: 5px 15px;
+    width:200px;
+    background-color: aliceblue;
+    font-family: Catamaran;
+    font-size: 14px;
+    line-height: 30px;
+    font-weight: 500;
+}
+.labelline{
+    width: fit-content;
+    font-size: 13px;
+    position: relative;
+    left: 15px;
+    top: -32px;
+    background-color: aliceblue;
+    transition: 0.2s ease;
+    user-select: none;
+    cursor: text;
+    padding: 0px 4px;
+}
+.passwordContent input:focus{
+    border: solid 1px teal;
+}
+.passwordContent input:not(.suspended):focus+.labelline{
+    color: teal;
+    transform: translate(-10px,-20px) scale(0.88);
+}
+
+.passwordContent.no-animation input:not(:focus) + .labelline {
+    color: teal; 
+    transform: translate(-10px, -20px) scale(0.88);
+    transition: none; 
+}
+
+
+.progress-bar {
+    margin-top: -8px;
+    width: 100%;
+    background-color: lightblue;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: 8px;
+    position: relative;
+}
+  
+  .progress-bar-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #4caf50;
+    transition: width 0.3s ease-in-out;
+    border-radius: 25px 0 0 25px;
+  }
+
+.diamond {
+    aspect-ratio: 1 / 1;
+    margin: 0px -2px;
+    background-color: #f44336;
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    scale: 0.8;
+}
+
+.conditionsStatistics{
+    display: flex;
+    justify-content: center;
+    height:40px;
+    margin-left: 200px;
+    transition: all 0.5s ease; 
+    overflow-x: hidden;
+    overflow-y: hidden;
+}  
+
+#locks{
+    padding: 8px;
+    transition: transform 0.5s ease;
+}
+
+.passwordCheckBtn{
+    float:right;
+    font-family: Catamaran;
+    color:black;
+    background: gainsboro;
+
+    border: solid 1px darkmagenta
+}
+
+.passwordCheckBtn {
+    transition: transform 0.2s ease-in-out;
+}
+
+.passwordCheckBtn:active {
+    transform: scale(0.95);
+}
+
+.passwordCheckBtn:hover{
+    cursor: pointer;
+}
+
+#conditionsContent{
+background: lightcyan;
+font-size: 13px;
+margin: 0px;
+padding: 0px 10px;
+}
+
+@keyframes vibrate {
+    0% { transform: translateX(0); }
+    12.5% { transform: translateX(-3px); }
+    25% { transform: translateX(3px); }
+    37.5% { transform: translateX(-3px); }
+    50% { transform: translateX(3px); }
+    62.5% { transform: translateX(-3px); }
+    75% { transform: translateX(3px); }
+    87.5% { transform: translateX(-3px); }
+    100% { transform: translateX(0); }
+}
+.vibrate {
+    animation: vibrate 0.5s linear;
+}
+
+.number{font-family: Lato;}
+.rotate-and-change {
+    transform: rotate(360deg);
+}
+
+.conditionsDiv{
+    max-width: 300px;
+    margin: 20px auto;
+    overflow-x: hidden;
+}
+.conditionsDiv p{
+    font-size: 13px;
+}
+.middleHR{
+    border-top: solid 1.5px black;
+}
+.middleBottomSection{
+    margin-top: 20px;
+    min-height: 500px;
+}
+.diamond img{
+    width: 16px;
+    display: block;
+    position: relative;
+    top: 1px;
+    left: 5px;
+}
+
+
+.wordle:not(button.wordle){
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;
+    gap:5px;
+    max-width: fit-content;
+    margin: auto;
+}
+.wordleRow{
+    display: flex;
+    gap:10px;
+}
+.wordleBox{
+    width: 50px;
+    height:50px;
+    background: #444242f0;
+    border-radius: 5px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+    color:white;
+    transition: all 0.3s ease-out;
+}
+
+.wordleWarning{
+    max-width: fit-content;
+    margin: auto;
+    margin-top: 10px;
+    padding: 1px 8px;
+    background: #ff000040;
+    border: solid 1px red;
+    font-size: 12px;
+    display: none;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+
+.keyboard {
+    padding:10px;
+}
+
+.keyboard-container {
+    text-align: center;
+}
+.keyboard button:not(.applyConditionBtn){
+    font-family: Catamaran;
+    margin: 1px;
+    font-size: 16px;
+    width: 30px;
+}
+
+#mark{
+    background: lightpink;
+    padding: 0 3px;
+    border-radius: 3px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: rgb(0,0,0); 
+    background-color: rgba(0,0,0,0.4);
+  }
+
+  .modal-content {
+    margin: clamp(10px, 25vh, 120px) auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 300px;
+    height: 400px;
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-image: url(/images/congrats-modal-background.jpg);
+    background-repeat: round;
+  }
+
+
+  .modal-content2{
+    margin: 20% auto; 
+    border: 1px solid #888;
+    width: 400px;
+    height: 150px;
+    text-align: center;
+    border-radius: 10px;
+    background: white;
+    position: relative;
+  }
+
+  .modal-contentBountyBox{
+    margin: 10vh auto;
+    border: 1px solid #888;
+    width: 500px;
+    height: 600px;
+    text-align: center;
+    border-radius: 10px;
+    background: white;
+    position: relative;
+  }
+
+.modal-contentBountyBox>div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 455px;
+}
+
+.modal-contentBountyBox button{
+    font-family: Catamaran;
+    padding: 3px 8px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.bountyGuideLine{
+    font-size: 12px;
+    margin: 0 5px;
+    background: honeydew;
+}
+
+.awardDivForBounty{
+    margin: 10px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.awardDivForBounty>div{
+    margin-top: 10px;
+}
+
+.awardDivForBounty input{
+    border:none;
+    border-bottom: solid 1px black;
+    outline: none;
+    width: 60px;
+    background: antiquewhite;
+    font-family: 'Lato';
+    font-size: 12px;
+}
+
+  .close2{
+    display: flex;
+    margin-left: auto;
+    width: fit-content;
+    padding: 5px;
+    cursor: pointer;
+    border-radius: 0 10px 0 0;
+  }
+
+  .close2:hover{
+    background: antiquewhite;
+  }
+
+
+.modal-content2>div{
+    margin-top: 40px;
+    font-weight: 600;
+}
+
+.innerModalButtons{
+    display: flex;
+    gap: 20px;
+    max-width: fit-content;
+    margin: auto;
+}
+
+.innerModalButtons>button{
+    font-family: Catamaran;
+    cursor: pointer;
+}
+
+
+  .modalBtn {
+    color: black;
+    margin: auto;
+    font-size: 28px;
+    font-weight: bold;
+    font-family: Catamaran;
+    transition: background-color 0.5s ease; 
+  }
+  
+  .modal-content h1{
+    font-size: 35px;
+    font-weight: 800;
+  }
+  
+  .modal-content p{
+    font-size: 20px;
+    font-weight: 700;
+    font-variant: petite-caps;
+  }
+  
+  .modalBtn:hover,
+  .modalBtn:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+    background: transparent;
+  }
+
+.puzzleData{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 13px;
+    padding-left: 15px;
+    background: #FDF7E7;
+    padding-bottom: 30px;
+}
+
+.puzzleData b{
+    color: firebrick;
+}
+
+.puzzleData h3{
+    text-align: center;
+}
+
+.container{
+    max-width: 250px;
+    margin: 20px auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap:5px;
+    border: solid 1px black;
+    padding: 10px;
+}
+.delete{
+    font-weight: 600;
+    color: red;
+}
+.middleSectionContent{
+    width: 100%;
+}
+
+.attribution{
+    background: #c9dfff;
+    font-size: 11px;
+    width: 80%;
+    max-width: 300px;
+    padding: 5px 10px;
+    margin: 10px auto;
+}
+
+.attribution:empty{
+    display: none;
+}
+.cusCharMap{
+    background:bisque;
+    font-size: 13px;
+    border-left: solid 1px burlywood;
+    border-right: solid 1px burlywood;
+    padding: 5px;
+}
+
+.puzzleSolve{
+    display: flex;
+    gap: 5px;
+    font-size: 12px;
+    align-items: center;
+    justify-content: flex-end;
+}
+.singleImage{
+    margin: auto;
+    width: 250px;
+}
+  
+  .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+.addBountySpan{
+    margin-top: 0;
+    color: cadetblue;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.addBountySpan:hover{
+    color: hotpink;
+}
+
+.spinner {
+    border: 3px solid lightblue;
+    border-top: solid 3px darkslategrey;
+    border-radius: 50% !important;
+    width: 25px!important;
+    height: 25px;
+    animation: spin 1s linear infinite;
+    padding: 0;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    appearance: none;
+    -moz-appearance: textfield;
+}
+
+.Three, .Five{
+    display: none;
+}
+.encloseInputs{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+}
+
+.submitBounty>button{
+    right: 5px;
+    bottom: 10px;
+    position: absolute;
+    padding: 8px 10px;
+    background: #149314;
+    color: white;
+    font-family: Catamaran;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.puzzleData>h2{
+    width: fit-content;
+    font-size: 15px;
+    margin: auto;
+    color: mediumvioletred;
+}
+.bountyInformation p{
+    font-size: 13px;
+    font-weight: 500;
+}
+.bountyInformation>p:nth-of-type(3){
+    line-height:20px;
+    margin: auto;
+    max-width: fit-content;
+    text-align: center;
+}
+.bountyInformation img{
+    width: 14px;
+    display: inline;
+    position: relative;
+    top: 2px;
+    left: 2px;
+}
+
+.fill-container {
+    width: 60%;
+    max-width: 160px;
+    height: 8px;
+    background-color: #e0e0e0;
+    overflow: hidden;
+    margin: auto;
+}
+  
+.filled{
+    height: 100%;
+    background-color: #4caf50;
+}
+
+.bountyStat{
+    display: flex;
+}
+.bountyStat p:nth-of-type(2){
+    margin-left: auto;
+    margin-right: 10px;
+    font-family: Lato;
+}
+  
+.deletePrompt{
+    font-size: 11px;
+    padding: 5px;
+    background: #ff000047;
+    text-align: center;
+}
+
+.undelete{
+    font-weight: 700;
+    cursor: pointer;
+}
+.deletedBody{
+    opacity: 0.5;
+}
+
+.commentWarn{
+    width: fit-content;
+    margin: auto;
+    font-size: 12px;
+    padding: 0 50px;
+    background: lightcyan;
+    font-weight: 500;
+}
+
+.commentTextArea::-webkit-scrollbar {
+    width: 10px;
+}
+
+.commentTextArea::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.commentTextArea::-webkit-scrollbar-thumb {
+    background-color: #888;
+    border-radius: 5px;
+    border: 2px solid #f1f1f1;
+}
+
+.commentTextArea::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.banned{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+.leftLinks span:first-of-type{
+    position: relative;
+    top: 5px;
+}
+
+
+.leftSection a{
+    display: flex;
+    gap: 10px;
+}
+.leftSection svg{
+    position: relative;
+    top: -1.5px;
+}
+.imageAtCenter img{
+    width: 60%;
+    margin: auto;
+    max-width: 700px;
+
+}

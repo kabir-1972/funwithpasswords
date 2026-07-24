@@ -1,0 +1,17 @@
+<input type="checkbox" name="container" checked>&emsp;Cannot Contain Small Case<br>
+<input type="checkbox" name="container">&emsp;Can Only Contain Small Case<br>
+<hr>
+<input type="checkbox" name="position">&emsp;Cannot Contain Capital Case<br>
+<input type="checkbox" name="position">&emsp;Can Only Contain Capital Case<br>
+<hr>
+<input type="checkbox" name="position2" checked>&emsp;Count Position Starting from the Beginning of the Password<br>
+<input type="checkbox" name="position2">&emsp;Count Position Starting from the End of the Password<br>
+
+<h4>Input the range where this condition needs to be imposed.</h4>
+<p class="bordered-corners">Input the range using a hyphen. Using <b>1-</b> means from the first to the end. Using <b>-3</b> means the last 3 positions. Moreover, using <b>0-</b> means the starting of the password and <b>-0</b> means the end of the password. Any other format of input indicates the whole range.</p>
+<input placeholder="Input the range using a hyphen. Any other format of input indicates the whole range. " value="1-5" name="range"><hr>
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+
+<p style="line-height: 25px;">Password  <span id='mark'>cannot contain any small case</span> characters <span id='withinThePosition'>within the position</span> <span id='mark'>1 to 5</span> <span id='positionOffset'>counted from the beginning</span> of the password.</p>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('notContainAnyCaseEnglish')">Apply Condition</button></div>

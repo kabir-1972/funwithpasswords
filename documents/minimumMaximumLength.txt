@@ -1,0 +1,11 @@
+<h4>Length of the Password</h4>
+<input placeholder="Input the length" value="8" type="number">
+<p class='instructions'>A maximum of 5 characters are allowed.</p>
+<input type="checkbox" name="container">&emsp;Set as the exact length<br>
+<hr>
+<input type="checkbox" name="container" checked>&emsp;Set as the minimum length<br>
+<input type="checkbox" name="container">&emsp;Set as the maximum length<br>
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<p>Password <span id='premark'>must be at least</span> <span id='mark'>8</span> characters long.</p>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('minimumMaximumLength')">Apply Condition</button></div>

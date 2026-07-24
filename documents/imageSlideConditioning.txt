@@ -1,0 +1,71 @@
+<p>Use the following board as the image sliding puzzle [Only the squares adjacent but not at a corner to the completely white squares are eligible to be swapped by clicking on them with the white square].</p>
+<p>You cannot use our images. You must create an image by yourself to use it in the puzzle.</p>
+<div class='container'>
+<div style="margin:auto;"class='spinner'></div>
+</div>
+<div class='imgSlideButtonContainer'>
+<button class='imgUploadForSlidePuzzle activeBtn'>Upload Eight Square Images</button>
+<button class='imgUploadForSlidePuzzle'>Upload A Square Image, Make us Break it Into Nine Equal Parts and Choose the Eight by Yourself</button>
+</div>
+<div class="multipleImage">
+<label for="fileInput" class="labelInputFile">
+    <div class="imageDropper">
+        <input type="file" accept=".jpg,.jpeg,.png,.webp" id="fileInput" hidden multiple>
+    <img src="/images/profile/uploadImage.svg" width="100px">
+    <h2>Drag and Drop or Click Here</h2>
+    <p>to choose the Image as you want</p>
+</div>
+    </label>
+    <div class="imageDropInstructions">
+<p>Permissible Image Formats are .jpg, .png, .webp. Each image can be of maximum size of 100 kB.</p>
+    </div>
+    <div class="multipleImageViews"></div>
+<div class='multipleImageButtons'>
+    <div class='multipleImageButtonSet'>
+<button disabled=true><i class="fa-solid fa-trash"></i>Delete</button>
+<button disabled=true><i class="fa-solid fa-ban"></i>Remove All</button></div>
+</div>
+<p class='multipleImageinstruc'></p></div>
+
+<div class="oneImage" style="display: none;">
+<label for="secondFileInput" class="labelInputFile">
+    <div class="imageDropper">
+        <input type="file" accept=".jpg,.jpeg,.png,.webp" id="secondFileInput" hidden>
+    <img src="/images/profile/uploadImage.svg" width="100px">
+    <h2>Drag and Drop or Click Here</h2>
+    <p>to choose the Image as you want</p>
+</div>
+    </label>
+    <div class="imageDropInstructions">
+<p>Permissible Image Formats are .jpg, .png, .webp. The image can be of maximum size of 1 MB.</p></div><br>
+<div class='secondContainer'></div><br>
+<p class='multipleImageinstruc'></p>
+
+<div class='oneImageButton'>
+<div><button disabled=true><i class="fa-solid fa-trash"></i>&ensp;Reset</button>
+</div></div>
+</div>
+<h4>Write the Condition Prompt.</h4>
+<p>Write what must be shown to the user to make him understand the condition imposed on the password. Can use a maximum of 450 characters.</p>
+<textarea rows="4" cols="50" id="DescriptionTextarea" class="CustomConditionTextArea">From The Image-Slide Puzzle Above: Evaluate the above integral and add the answer to your password. Your password must end with the answer.</textarea>
+<p id='wordCount'>99/450</p>
+<hr>
+<p>Based on the Condition Prompt, the User must include [or must not include] something in the password. Set those Conditions.</p>
+<p class='instructions'>A maximum length of <span id='number'>50</span> characters is allowed.</p>
+<input placeholder="Input the word that you want to set the condition upon [max 50 characters]" value="-1" id="wordToConsider"><p></p>
+<input type="checkbox" name="container" checked>&emsp;Cannot Contain the Character(s)<br>
+<input type="checkbox" name="container">&emsp;Contains the Character(s)<br>
+<h4>Input the range where this condition needs to be imposed.</h4>
+<p class="bordered-corners">Input the range using a hyphen. Using <b>1-</b> means from the first to the end. Using <b>-3</b> means the last 3 positions. Moreover, using <b>0-</b> means the starting of the password and <b>-0</b> means the end of the password. Any other format of input indicates the whole range.</p>
+<p class='instructions'>A maximum length of <span id='number'>50</span> characters is allowed. Cannot start or end with a comma(,)</p>
+<input placeholder="Input the range using a hyphen. Any other format of input indicates the whole range. " value="6-10" id="theRange"><p></p>
+<input type="checkbox" name="position" checked>&emsp;Positions counted from the beginning of the word<br>
+<input type="checkbox" name="position">&emsp;Positions counted from the end of the word<br>
+
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<div>
+<p style="line-height: 23px;" id="firstLine">Password <span id='canOrNot'>cannot</span> contain the word(s) [or character(s)] that is an <span id='mark'>answer</span> to the above image-slide puzzle <span id='withinThePosition'>within the position</span> <span id='mark'>6-10</span> <span id='position'>counted from the beginning of the word</span></p>
+<p id="secondLine">Solve the Riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?</p>
+</div>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('imageSlideConditioning')" disabled=true>Apply Condition</button></div>

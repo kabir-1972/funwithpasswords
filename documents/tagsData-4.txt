@@ -1,0 +1,104 @@
+<h4 id='literature'>literature</h4>
+<p>Literature refers to written works, especially those considered to have artistic or intellectual value. It encompasses a wide range of genres and forms, including novels, poetry, plays, essays, and short stories. In order to includes puzzles based upon this tag, we can have literary quizzes, literary anagrams, quote identification, character match, plot puzzles, theme exploration, literary devices and story endings. As an example:</p>
+<p id='conditionsContent'>The summary below is based on a English Nowel, add the first publishing year in your password:
+<span class='riddle'>A young orphaned boy attends a magical academy and discovers his destiny involves confronting an evil sorcerer from his past. Along the way, he makes close friends and uncovers secrets about his own history.</span></p>
+<p>The summary depicts the story of the famous novel, Harry Potter and the Philosopher's Stone, published in <span id='mark'>1997</span>.</p>
+<hr><h4 id='logic-grid'>logic-grid</h4>
+<p>A logic grid is a type of puzzle that requires solvers to use deductive reasoning to fill in a grid based on a set of clues. The grid usually involves matching items in different categories, such as people, items, and days, with the goal of finding a unique solution that fits all the provided clues. Matching Puzzles, Deduction Games, Mystery Scenarios, Scheduling Puzzles, Challenge Levels are some of the best fit for these types of puzzles. If I suggest:</p>
+<p id='conditionsContent'>Three friends—Anna, Ben, and Clara—attended three different events (concert, movie, play) on three different days (Friday, Saturday, Sunday). Use the clues to figure out who went to which event on which day.<br>
+<span class='riddle'>Ben did not go to the concert.<br>The person who went to the movie went the day before Clara's event.<br>Anna went to the event on Saturday.</span>
+Which event took place on Friday? Add that to your password.</p>
+<p>A very usual answer is <span id='mark'>movie</span>. Find it yourself with a bit of brainstorming.</p>
+<hr><h4 id='logical-deduction'>logical-deduction</h4>
+<p>Logical Deduction involves using reasoning and given information (such as clues, statements, or evidence) to arrive at a conclusion that is logically sound. In puzzles, logical deduction requires players to analyze facts, eliminate possibilities, and draw conclusions that must be true based on the provided information. It is a tag that is used with the tag logical grid in order to explain the state of logically thinking the solution of the puzzle.</p>
+<h2>M</h2>
+<hr><h4 id='mathematics'>mathematics</h4>
+<p>Mathematics is the study of numbers, shapes, patterns, and relationships using systematic and logical reasoning. It encompasses various branches, such as arithmetic, algebra, geometry, calculus, and statistics, among others. Mathematics forms the foundation of logical thinking, problem-solving, and analytical skills. It is a parent tag and consists of many other tags as its child. It is, perhaps best, to consider that tags and study them rather than this tag at all.</p>
+<hr><h4 id='mazes'>mazes</h4>
+<p>A maze is a complex network of paths or passages with one or more routes leading from an entrance to an exit. The goal is to find a way through the maze from start to finish, often navigating around dead ends and wrong turns. Mazes are entirely based on images, but still if you want (my curious mins wants to know), can create and perhaps upload a maze puzzle only based on text. Here is a visual:</p>
+<img src="images/tagActivity/helical-maze.svg">
+<p id='conditionsContent'>There are certain rules along with the normal rules [cannot cross the Hedge or through the same route more than once] of maze in this game which are:<br>
+1. Start from any positions A, B, C, D or E as you want.<br>
+2. The six circular paths are marked with their score, with 1 to 6 from inner ring to the outer one.<br>
+3. Pass through all the doors. A total of 10 doors are drawn, with different colors.<br>
+4. The maze is open and free, you can go outside the maze at any point.<br>
+So, what is the maximum point you can earn from this maze through exactly one route? Mention that in your puzzle.</p>
+<p>Being partially inspired from this <a href="https://puzzling.stackexchange.com/questions/127487/circular-hedge-maze">puzzle</a>, the largest score to obtain is <span id='mark'>21</span>.</p>
+<hr><h4 id='medicine'>medicine</h4>
+<p>Medicine is the science and practice of diagnosing, treating, and preventing illnesses and injuries. It encompasses a wide range of practices and fields, including pharmacology, surgery, diagnostics, and public health. Puzzles can be made based on topics like: Medical Case Studies, Pharmacology Challenges, Anatomy Puzzles, Medical Procedures, Medical Terminology, Epidemiology and Public Health etc. As an example, I would like to introduce:</p>
+<p id='conditionsContent'>
+You are presented with a patient's symptoms and medical history, including periodic fever, rash, and light joint pain. The patient has recently traveled to a region known for a specific infectious disease. What disease is the patient suffering from? Add it to your password.</p>
+<p>Periodic fever reminds me of <span id='mark'>malaria</span>. Include it and you're done.</p>
+<hr><h4 id='meta-puzzles'>meta-puzzles</h4>
+<p>Meta Puzzles are puzzles that involve solving a primary puzzle or series of puzzles to reveal a solution or clue for an overarching, more complex puzzle. They often require solvers to use information or answers from earlier puzzles to unlock or decode the final solution. Puzzles like Puzzle Series, Clue Integration, Cross-Referencing, Layered Challenges, Complex Solutions etc. Meta puzzles as you can see, is actually a combination of various forms of puzzles. In fact, you can chain up a few puzzles and then continue imposing conditions on the puzzle to get along. It is a parent tag to various other child tags like enigmatic puzzles, crosswords, kenken, haiku etc.</p>
+<hr><h4 id='minesweeper'>minesweeper</h4>
+<p>Minesweeper is a classic single-player puzzle game where the objective is to uncover all the safe squares on a grid without triggering hidden mines. The grid consists of cells that can either be empty, contain a number (indicating how many adjacent cells have mines), or be a mine itself. The game is won by revealing all non-mine cells, and it is lost if a mine is triggered. Puzzles like Custom Grid Puzzles, Logic-Based Puzzles, Minesweeper Variants or Minesweeper Challenges. You can add an image and create puzzles based on that, specially if you are a minesweeper geek.</p>
+<hr><h4 id='music'>music</h4>
+<p>To create puzzles based on music, you can consider Music Theory Puzzles, Guess the Song, Musical Cryptograms, Rhythm Puzzles, Melodic Jigsaw, Lyric Matching and Music Trivia etc. I do not know about music tones since I am not a musician, but setting up musical lyrics with an emoji sequence seems to be a favourable choice here:</p>
+<p id='conditionsContent'><span class='riddle'>🎵🔥🏃🕶️✈️💨</span>
+The theme is based on a music by Kenny Loggins, add the name in lowercase without any space to your password.</p>
+<p>The name is <span id='mark'>dangerzone</span>, that needs to be set in the password.</p>
+<hr><h4 id='mystery'>mystery</h4><p>
+Mystery involves something that is difficult or impossible to understand, explain, or solve. In storytelling, mysteries often involve a puzzle, crime, or enigma that needs to be unraveled, engaging the audience in finding clues and piecing together the truth. To create puzzles based on this, you can use Whodunit Puzzles, Escape Room Challenges, Murder Mystery Games, Riddle Chains, and Hidden Object Puzzles.</p>
+<hr><h4 id='mythology'>mythology</h4>
+<p>Mythology refers to a collection of myths, stories, and legends that are often tied to a particular culture or religion. 
+Mythical Character Riddles, Story Sequence Puzzles, Symbolism Matching, Mythological Creatures Quiz, Crossword Puzzles and Logic Grids with Myths might be of some help.</p>
+<p id='conditionsContent'>
+Answer of the Riddle needs to be in your password:
+<span class='riddle'>I was chained to a rock as a divine price,<br>My liver devoured, not once but twice.<br>I stole fire from the gods, a daring feat,<br>Bringing light to mankind, an Olympian cheat.</span>
+Who am I?</p>
+<p>
+<span id='mark'>Prometheus</span>, I am.
+</p>
+<h2>N</h2><hr><h4 id='nim'>nim</h4>
+<p>Nim is a mathematical game of strategy involving two or more players who take turns removing objects from distinct piles or heaps. The player forced to take the last object loses, or wins, depending on the version of the game. The game involves combinatorial game theory and is often used to teach principles of strategy and mathematics. Different types of puzzles like: Strategic Puzzles, Mathematical Challenges, Game Variations and Historical Problems etc. can be made based on this. If you want me to show an example, I may think of something like this:</p>
+<h5>The Nim Riddle</h5>
+<p>Consider I have 16 sticks, arranged in 4 rows as a triangle, means 1 stick in the first row, 3 in the second, 5 in the third and 7 in the fourth one. Players A and B can pick any number of sticks from each of the row, but cannot pick sticks from more than one row at a time. The stick removed is given in paired tuple, for instance \((1,4)\) means a stick from row-4 has been removed. We write such tuples in sequence, like \((2,3),(1,1),(1,3),(2,2),(3,4),(1,3),(3,4)\) where the tuples indicate which stick has been removed by both the players. If A has started the game, his first move was \((2,3)\), B chose \((1,1)\) and then A again. If I want B to lose, what must be the next tuples in the sequence?</p>
+<p id='conditionsContent'>Add that sequence, exactly it is, in your password. With the parenthesis and the comma.</p>
+<p>The next sequence starts with B. If B is to lose, it must end with B too and A must keep one stick unremoved for B so that B removes it. We have \(13\) sticks removed, with \(3\) on the board. Here, it is evident that B is bound to lose, whichever sticks he picks out. Starting with \((1,4)\), we can have \((1,3)\) and \((1,2)\) and B loses. Any arrangement of this sequence causes B to lose. So the answer is all the six, <span id='mark'>\((1,4),(1,3),(1,2)\)</span>, <span id='mark'>\((1,4),(1,2),(1,3)\)</span>, <span id='mark'>\((1,3),(1,2),(1,4)\)</span>, <span id='mark'>\((1,3),(1,4),(1,2)\)</span>, <span id='mark'>\((1,2),(1,3),(1,4)\)</span> or <span id='mark'>\((1,2),(1,4),(1,3)\)</span>. Any of these needs to be present in the password.
+<img src="images/tagActivity/nim.svg" style="width:200px"></p>
+<hr><h4 id='nonogram'>nonogram</h4>
+<p>Nonogram is a type of logic puzzle similar to a picross. It involves filling in a grid based on numerical clues given for each row and column. The numbers indicate how many consecutive blocks of cells should be filled in that row or column, with at least one empty cell separating each block. The objective is to reveal a hidden picture or pattern by correctly filling in the grid according to these clues. Based on nongrams, you can create puzzles like:</p>
+<img src="images/tagActivity/nonogram.svg" style="width:200px"><br>
+<p id='conditionsContent'>After completing this puzzle, what percentage of white boxes are found? Add the number to your password.</p>
+<p>After the solution, 8 boxes are white out of 25, creating a <span id='mark'>32</span> percent of possession, that is to be added to the password.
+<img src="images/tagActivity/nonogram-solved.svg" style="width: 200px;"></p>
+<hr><h4 id='number-sequence'>number-sequence</h4>
+<p>Number Sequence refers to a list of numbers arranged in a specific order following a particular rule or pattern. The challenge often involves identifying the rule governing the sequence and using it to predict future numbers or to find missing values in the sequence. Puzzles like Pattern Identification, Missing Numbers, Complex Sequences, Real-world Sequences can be such examples. A tiny such example would be:</p>
+<p id='conditionsContent'>
+Find the next three numbers in the sequence: \(101, 12, 11, 10, ...\) and merge them together and add it to your password.</p>
+<p>\(101\) is the digit \(5\) in base-2 system. Afterwards, \(12\) is the digit \(5\) in base-3 system and finally \(10\) is in base-4 system, the next three numbers need to the digit \(5\) in base-5, base-6 and base-7 system, all of which are 5. So the answer is <span id='mark'>555</span> here.</p>
+<hr><h4 id='number-theroy'>number-theroy</h4>
+<p>Number Theory is a branch of mathematics focused on the properties and relationships of integers. It involves studying various aspects of numbers, such as divisibility, prime numbers, congruences, and the solutions of equations in integers. One of my most favorite tags, you can create numerous puzzles based on these, if you are a true mathematics-lover. Puzzles like Prime Number Puzzles, Divisibility Problems, Congruences Diophantine Equations and Perfect Numbers are some of the best types made on this tag. If I show you a problem example:</p>
+<p id='conditionsContent'>Max and Plank are two friends. They pick two positive integers, multiply it by 5 and then divide by 2. Max found the number to be a perfect integer, while Plank found to be a decimal, so he rounded off. They again, multiply it by 5 and then divide it by 2. This time Plank found an integer, but Max a decimal number. After Max has rounding off, finally, they divided it by 25. Max found the quotient to be 7, but Plank found it to be 9. Find the L.C.M. (Least Common Multiple) of the numbers they intially picked and add it to your password. </p>
+<p>Max considered 30 as his number, while Plank considered 39. The L.C.M. of the set is <span id='mark'>\(390\)</span> that is to be included in the password.</p>
+<h2>O</h2>
+<hr><h4 id='olympics'>olympics</h4>
+<p>The Olympics are a global multi-sport event that occurs every four years, featuring summer and winter sports competitions. Olympic Trivia Quizzes, Event Matching, Medal Count Logic Grids, Visual Puzzles, Word Searches and Crosswords and Sequence Challenges may help you create puzzles based on this tag.</p>
+<p id='conditionsContent'>Solve the riddle and include the last three letters of it in your password.<span class='riddle'>I light up the stadium at every game's start,<br>From ancient Greece, I got my spark.<br>I’m carried around the world with pride,<br>To honor athletes far and wide.</span></p>
+<p>The answer to this riddle is The Olympic Torch. You need to include the word <span id='mark'>rch</span> in your password.</p>
+<hr><h4 id='oppogram'>oppogram</h4>
+<p>An Oppogram is a type of word puzzle in which you must find words that are opposites or antonyms of given clues to form a new word or phrase. To create such puzzles, you can consider options like: Reverse Definitions, Opposite Word Chains, Phrase Deconstruction and Synonym-Antonym Challenges etc. For you convenience, I am creating an example here:</p>
+<p id='conditionsContent'>Consider the following four words, whose oppograms represent a substance found to be playing a pivotal role in formation of life: <span class='riddle'>imagined water seldom outbox</span>It has two words, made up of 20 letters.</p>
+<p>The term is <span id='mark'>deoxyribonucleic acid</span>, anagrams to <b>occured ice daily inbox</b>.</p>
+<hr><h4 id='optimization'>optimization</h4>
+<p>Optimization is the process of finding the best solution or outcome among a set of possible choices, often subject to specific constraints or conditions. It involves maximizing or minimizing a function, cost, time, or other parameters to achieve the most efficient or effective result. If you are using the <span class='tag'>calculus</span> tag, then make sure to add this tag, with cases where you want the user to find the minima-maxima of a function using <span class='tag'>derivative</span> tags. For example, consider the following <b>Knapsack Challenge:</b></p>
+<p id='conditionsContent'>
+You are a treasure hunter with a bag that can hold up to 10 kg. You find four items with the following weights and values:
+<span class='riddle'>Item A: 2 kg, Value: 10 points<br>Item B: 3 kg, Value: 14 points<br>Item C: 4 kg, Value: 16 points<br>Item D: 6 kg, Value: 20 points</span>
+Add the maximum point to your password.</p>
+<p>In a <b>Knapsack Challenge</b>, one item is allowed only once, so picking A, B and C is the best solution, raising a total of <span id='mark'>34</span> points.</p>
+<hr><h4 id='outer-space'>outer-space</h4>
+<p>Outer Space refers to the vast, seemingly infinite expanse that exists beyond Earth's atmosphere, encompassing all celestial bodies like stars, planets, moons, asteroids, and other cosmic phenomena. You can consider puzzles like Astronomy Trivia, Space Exploration Challenges, Constellation Identification, Physics Puzzles and Escape Room in Space as these sorts of puzzles.</p>
+<p id='conditionsContent'><span class='riddle'>I am not the closest, yet I shine so bright,<br>
+With rings around me, a mesmerizing sight.<br>
+Not larger among all, still I hold great might,<br>
+Which planet am I in the endless night?</span>
+Include the name of the planet's largest satellite in your password.</p>
+<p>Saturn has the largest satellite named <span id='mark'>titan</span>, that our password must have in it.</p>
+<h2>P</h2>
+<hr><h4 id='pangram'>pangram</h4>
+<p>A Pangram is a sentence that contains every letter of the alphabet at least once. The most famous example in English is "The quick brown fox jumps over the lazy dog." To create pangrams, you can consider things like: Fill-in-the-Blanks, Pangram Construction, Spot the Missing Letter and Anagram Pangrams etc. As an example:</p>
+<p id='conditionsContent'>
+Instructions: The following sentence is almost a pangram but is missing some letters. Identify the missing letters, arrange them lexicographically and add it to your password:<span class='riddle'>A wizard's job is to vex chumps in fog.</span></p>
+<p>The letters <span id='mark'>k,l,q,y</span> are not in the sentence and need to be in the password then.</p>

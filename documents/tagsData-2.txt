@@ -1,0 +1,129 @@
+<h4 id='code'>code</h4>
+<p>By code, I basically mean computer codes. Computer code, often referred to as programming code or simply code, is a set of instructions written in a programming language that tells a computer how to perform specific tasks. You can include a code and tell the user to include the input of the code into his password.</p>
+<p id='conditionsContent'>Consider the following C code and mention the output anywhere in your password.<br>
+<code>#include &lt;stdio.h&gt;<br><br>
+int main() {<br>
+    int number=0;<br>
+    number=printf("Spider-Monkey");<br>
+    printf("%d\n", number);<br>
+    <br>
+    return 0;<br>
+}
+</code></p>
+<p>The user needs to add the string <span id='mark'>Spider-Monkey13</span> in his password to fulfill this condition.</p>
+<hr><h4 id='combinatorics'>combinatorics</h4>
+<p>Combinatorics is a branch of mathematics that deals with counting, arranging, and analyzing the structure of finite sets of objects. Its vast field is divided into two main subjects further, combination and permutation. For further study, I refer this article on <a href="https://en.wikipedia.org/wiki/Combination">combination</a> and <a href="https://en.wikipedia.org/wiki/Permutation">permutation</a>. You can simply add a mathematical problem on combinatorics and make the user add the answer to their password if they want.</p>
+<p id='conditionsContent'>Six men, all of different heights are to be seat in a bus of six seats arranged in two rows so that, in any of these combinations, a shorter man is behind a taller one. How many such cases are possible?<br>
+Include the answer to this problem in your password.</p>
+<p>Being inspired from <a href="https://math.stackexchange.com/questions/4960672/arranging-people-in-a-jeep">here</a>, the answer is <span id='mark'>90</span> that is to be included in the password.</p>
+<hr><h4 id='computer-puzzle'>computer-puzzle</h4>
+<p>Computer-based puzzles are a great way to enhance problem-solving skills, logical thinking, and coding abilities. These puzzles often involve concepts from programming, algorithms, computer science theory, cryptography, and even system design. I won't be adding any example here, but you can assign tasks like coding challenges, logic puzzles, cryptographic puzzles, algorithm puzzles, recursion and dynamic programming, pattern recognition and sequence puzzles, logic gates and circuits, game based puzzles, optimization problems, regex puzzles, binary and bit manipulation puzzles [like flip bits or binary search] etc. in your puzzle with the mentioned tag.</p>
+<hr><h4 id='computer-science'>computer-science</h4>
+<p>Puzzles based on computer science often involve concepts from algorithms, data structures, computational theory, and logic. Examples might include several types of activities like algorithmic puzzle, graph theory puzzle, dynamic puzzle, combinatorial optmization, complexity theory, data structures, string processing, backtracking, computational geometry, cryptography and security, game theory, graph traversal, bit manipulation, algorithm design paradigms, simulation and modeling etc. I can show an example based on this, like:</p>
+<p id='conditionsContent'><img src="images/tagActivity/sorting.svg"  style="width:200px">
+What algorithm of sorting is this? Add it to your password.</p>
+<p>If the user considers the answer to be <span id='mark'>selection sort</span>, his guess is correct.</p>
+<hr><h4 id='connect-wall'>connect-wall</h4>
+<p>A Connect Wall puzzle involves sorting 16 clues into four groups of four connected items. Each group shares a hidden connection, such as common themes, categories, or associations. The challenge is to correctly identify the groups and figure out their connections. It's a popular puzzle format used in quiz shows and games, often testing both general knowledge and lateral thinking skills. I can manage an example based on it. Consider the following array of words:</p>
+<p id='conditionsContent'>
+<span class='riddle'>Style	Insurance	Arrow	Messenger<br>
+Spike	Eggs	Line	Forlorn<br>
+Triangle	Birds	Taiwan	Freedom<br>
+Chevron	Toucan	Goose	Hack</span>
+If one group is based on shapes that has sharp edges, one group has words that can be all prefixed with the word 'Life', one group has numbers phoneticaly in their name and another group has relationship with pigeons, find the remaining word present in any of these groups that has the other three words as: birds, goose, eggs.</p>
+<p>Precisely, this is what happens here:<br>
+Things with sharp edges: spike arrow chevron triangle.<br>
+Something you can add “life” to as a prefix to make a phrase: line style hack insurance<br>
+Has numbers phonetically in their names: taiwan, freedom, forlorn, toucan<br>
+Related to pigeons: bird goose eggs messenger</p>
+<p>It is clear that, we want the user to have the word <span id='mark'>messenger</span> to be in the password.</p>
+<hr><h4 id='cricket'>cricket</h4>
+<p>Cricket is a bat-and-ball sport played between two teams of eleven players each. Match Scenarios, Scoring Challenges, Player Statistics, Rules and Umpiring, Historical Moments, Fielding Positions and Strategy and Tactics can be some of the best types of puzzles made on cricket.</p>
+<p id='conditionsContent'>What is the term for when a batsman is dismissed by the bowler hitting the stumps?</p>
+<p>The answer to this is <span id='mark'>bowled</span>.</p>
+<hr><h4 id='cross-words'>cross-words</h4>
+<p>Crosswords are word puzzles where clues lead to words that fit into a grid. The grid has black and white squares, with white squares forming the space for words. Each word intersects with others, sharing letters at crossing points. Each numbered square corresponds to a clue, which can be for either a horizontal or vertical word. An example could be thus:</p>
+<img src="images/tagActivity/crossWord.svg">
+<p>With the clues given as:<br>
+<b>Across:</b><br>
+<b>1.</b> The Act of Pedagogy<br>
+<b>3.</b> Research on Something to Gain Further Knowledge<br>
+<b>6.</b> Act of Reading Something in order to Acheive Knowledge<br>
+<b>7.</b> An exam<br></p>
+<p><b>Top to Bottom:</b><br>
+<b>2.</b> Reply to a Question<br>
+<b>4.</b> When a task is accomplished<br>
+<b>5.</b> An adhesive liquid that stick things together</p>
+<p id='conditionsContent'>Input the word that is found across the position 6 in the password.</p>
+<p>The answer is necessarily <span id='mark'>learn</span>, that is to be included into the password.</p>
+<hr><h4 id='cryptic-clues'>cryptic-clues</h4>
+<p>Cryptic crosswords are a type of crossword puzzle where each clue is a wordplay puzzle in itself. Unlike standard crosswords where clues are straightforward definitions, cryptic clues are designed to be more challenging and often involve various forms of wordplay.</p>
+<p id='conditionsContent' style="text-align: center;">Consider the cryptic clue:<br>A cider's stirred for cocktail (7).<br>Add the answer into your password.</p>
+<p>The explanation is as mad as this: The letters in A CIDER'S are “stirred,” or anagrammed, to get <span id='mark'>SIDECAR</span>. Sidecar is indeed a term for a cocktail. I am not going to prove it here, that's up to you. So you need to include the word into your password on the go. There can be numerous other rules, you introduce them cryptically into your password.</p>
+<hr><h4 id='cryptic-passwords'>cryptic-passwords</h4>
+<p>Cryptic Passwords are the passwords that are based upon cryptic clues. There is nothing more to be discussed here.</p>
+<hr><h4 id='currency'>currency</h4>
+<p>Currency is a system of money used as a medium of exchange for goods and services. You can try currency conversion puzzle [That's extremely volatile since the conversion rates fluctuate almost daily], currency themec crosswords, currency identification puzzles, mathematical currency puzzle, currency based logic puzzle, currency-themed riddles, hidden currency puzzles [Hide images or symbols of different currencies in a larger picture or within a series of clues, and have participants find and identify them] and a lot other stuffs you can imagine. I can simply show an example to identify a currency from a riddle:</p>
+<p id='conditionsContent'>I am a currency with a name that with three-letters together.<br>In the land of the rising sun, I am the fuel, work hard to gather.</p>
+<p>The land of rising sun is Japan, the currency <span id='mark'>yen</span> has three letters too, that fits here best.</p>
+<h2>E</h2>
+<hr><h4 id='emoji'>emoji</h4>
+<p>Emojis are small digital icons or images used to express emotions, concepts, or objects in text-based communication. You can create puzzles bassed on emojies in a number of ways, like: Emoji Rebus (Create a rebus puzzle where emojis represent parts of a phrase or word. Participants need to decode the emojis to figure out the phrase.), Emoji Riddles, emoji pictograms, emoji word search, emoji crossword, emoji code, emoji puzzles with missing elements and other stuffs. I can mention an example as:</p>
+<p id='conditionsContent'>
+The following emoji sequence indicates the name of a video game [moreover, it is a franchise].
+<span class='riddle'>⭐️🪖:⚔️💀⭐️</span>Include the release date of this video game in your password.</p>
+<p>The answer is <span id='mark'>1991</span>, the game being Star Wars: Attack on Death Star.</p>
+<hr><h4 id='english-grammar'>english-grammar</h4>
+<p>The most useful and used tag in this site is the english-grammar. This is perhaps the most easiest puzzle to create. A number of such cases are possible: Fill-in-the-Blank Sentences, Grammar Crossword, Sentence Scramble, Identify the Error, Match the Terms, Tense Conversion Puzzle, Parts of Speech Hunt, Grammar Riddles, Word Form Puzzle and Sentence Transformation Puzzle etc. The most usual form is rearranging words in a sentence to find the perfect meaning:</p>
+<p id='conditionsContent'>curse as have the If you would in me I betrayed equal die, and share to you same hadn't left an me<br>
+Add the parts of speech of the fourth word from the cursed sentence above into your password.</p>
+<p>The sentence after being rearranged is: If you hadn\'t betrayed me and left me to die, I would have an equal share in the curse same as you. The fourth word be betrayed, making the answer to be <span id='mark'>verb</span>.</p>
+<hr><h4 id='enigmatic-puzzle'>enigmatic-puzzle</h4>
+<p>An enigmatic puzzle is a type of puzzle that presents a mystery or challenge that requires clever thinking, interpretation, and sometimes decoding to solve. These puzzles often involve indirect or hidden clues, wordplay, riddles, or symbolic representations that are not immediately obvious. Passwords with cryptic clues, Mystery and Ambiguity, Wordplay and Language Tricks, Hidden Clues, Symbolism and Indirect References, Lateral Thinking falls under this category. This is infact a vast tag, encapsulating a number of few other smaller tags, each of which I have already discussed. Any further example here seems redundant.</p>
+<h2>F</h2>
+<hr><h4 id='family'>family</h4>
+<p>Family-based puzzles are puzzles that revolve around the concept of family relationships, dynamics, and roles. They often involve solving problems or riddles that require understanding the connections between family members, such as identifying relationships, figuring out family trees, or interpreting clues about family interactions. Categories of such tags are: Focus on Relationships, Logical Connections, Family Trees, Use of Common Family Terms, Scenario-Based, Cultural and Emotional Context. A simple example could be:</p>
+<p id='conditionsContent'>
+There are five members in the Smith family: John, Sarah, Mike, Emma, and Lucy. Here are some clues about their relationships:
+<span class='riddle'>
+John is Emma's father.<br>
+Mike is Sarah's only brother.<br>
+Lucy is Mike's daughter.<br>
+Sarah is not Lucy's mother.<br>
+John has only one son.</span>
+Add the name of daughters of John, lexicographically, without any space in small cases in your password.</p>
+<p>The family relationship is simple, find it out yourself. The answer is <span id='mark'>emmasarah</span>.</p>
+<hr><h4 id='finance'>finance</h4>
+<p>Finance can be used to create engaging and educational puzzles by incorporating various financial concepts, terms, and scenarios. There can be several ways to create puzzles based on finance, Budgeting Puzzle, Investment Growth Puzzle, Currency Conversion Puzzle, Financial Ratio Puzzle, Debt Repayment Puzzle, Savings Goal Puzzle, Stock Market Puzzle, Financial Planning Puzzle, Tax Calculation Puzzle and Financial Statement Puzzle. The puzzles are a bit more mathematical than theoretical as seen from the example:</p>
+<p id='conditionsContent'>You invest \($2,000\) in a savings account that offers an annual interest rate of \(4%\), compounded quarterly. How much will your investment be worth after \(5\) years? Add the integral part in your puzzle.
+</p>
+<p>A bit of mathematics leads to an answer of <span id='mark'>\(2440\)</span> to be included in your password.</p>
+<hr><h4 id='flags'>flags</h4>
+<p>Flags are symbolic pieces of cloth (or digital representations) that are used to represent countries, organizations, signals, or specific messages through colors, patterns, and designs. Various forms of puzzles like Identification Puzzles, Pattern Matching, Sequence Puzzles, Trivia Quizzes, Spot the Difference, Memory Puzzles. I can show an example:</p>
+<p id='conditionsContent'>Consider two descriptions of flags of two different countries:
+    <span class='riddle'>
+    A circle with a red sun and a green field.<br>
+    A red maple leaf against a white background.<br>
+    Three vertical stripes: green, white, and orange.</span>
+Add the name of country that has the smallest area among the three in your password.</p>
+<p>The first flag is of Bangladesh's, the second is of Canada's and the third belongs to Ireland. <span id='mark'>Ireland</span>, having the smallest area, gains its position in the answer.</p>
+<hr><h4 id='football'>football</h4>
+<p>Football is a team sport in which two teams of eleven players each compete to score goals by advancing a ball into the opposing team's net, primarily using their feet. Match Scenarios, Player Statistics, Historical Events, Rules and Terminology, Formation Puzzles and Trivia Questions can be some great choices of creating such puzzles.</p>
+<img src="images/tagActivity/football.svg"><br>
+<p id='conditionsContent'>What kind of football team formation is this? Insert it as it as in your password.</p>
+<p>The answer is <span id='mark'>4-4-2</span>, that the password needs to have.</p>
+<hr><h4 id='food'>food</h4>
+<p>Food Riddles, Ingredient Matching, Crossword Puzzles, Recipe Scrambles, Food Logic Grids and Visual Puzzles might be the way to go to create such puzzles. As you can see:</p>
+<p id='conditionsContent'>
+Solve the riddle and add the answer to your password.
+<span class='riddle'>I'm round and flat, served hot or cold,<br>With cheese, sauce, and toppings bold.<br>From Italy I come, a favorite treat,<br>A classic dish that's hard to beat.</span></p>
+<p>Toppings must remind you of <span id='mark'>pizza</span>.</p>
+<hr><h4 id='formation-of-numbers'>formation-of-numbers</h4>
+<p>The formation of numbers refers to the way numbers are structured, represented, or combined using digits (0-9) and symbols to create values, sequences, or patterns. Number Sequences, Missing Number, Magic Squares, Sudoku, Arithmetic Puzzles, Digit Rearrangement are some of the best ways to create such puzzles. An example, more mathematical and robust, can be as:</p>
+<p id='conditionsContent'>Find the total number of \(4\) digit number in the closed interval \([2022,4482]\) formed by using the digits \(0,2,3,4,6,7\) with repetition being allowed. Include the answer in your password.</p>
+<p>As solved <a href="https://math.stackexchange.com/a/4960252/649302">here</a>, the answer is <span id='mark'>\(569\)</span>, which needs to be in your password.</p>
+<h2>G</h2>
+<hr><h4 id='geography'>geography</h4>
+<p>Geography is the study of Earth's landscapes, environments, and the relationships between people and their environments. There can be several ways to build up puzzles based on geography, like: <b>Map Identification</b> (Show a map with highlighted areas or outlines, and ask players to identify countries, states, capitals, or landmark), <b>Landmark Match</b> (Present images of famous landmarks and challenge participants to match them with their locations), <b>Country Border Puzzles</b> (Create puzzles where players guess which countries share borders based on visual or descriptive clues), <b>Climate Zone Challenges</b> (Ask players to place regions or cities into correct climate zones based on descriptions of weather patterns), <b>Flag and Country Pairing</b> (Combine the study of geography with flags by asking participants to match flags to their respective countries on a blank map), <b>Geographical Odd One Out</b> (Present a set of locations based on cities, countries, physical features and have the user pick the one that doesn't fit based on criteria like continent, climate, or population). An example could be so:</p>
+<p id='conditionsContent'>This towering structure in South America is one of the New Seven Wonders of the World and overlooks a city known for its carnival. What is the landmark? Include that, as it is exactly spelled, in your password.</p>
+<p>You may guessed correct, the <span id='mark'>Christ the Redeemer</span> in Rio de Janeiro of Brazil is the answer.</p>

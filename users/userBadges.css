@@ -1,0 +1,109 @@
+.puzzlesTop{
+    display: flex;
+    gap:10px;
+    flex-wrap: wrap;
+}
+.puzzlesTop>div{
+    display: flex;
+    margin-left: auto;
+    align-items: center;
+}
+
+.profileLeft{
+    flex:1;
+}
+
+.activeButton{
+    background: #00000030;
+    font-weight: 800;
+}
+
+h2 #number{
+    font-size: 17px;
+}
+
+.titleBar{
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.badgesDiv{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.badgesDiv>span:nth-of-type(2){
+    margin-left: auto;
+}
+
+.badgeContainer{
+    border-radius: 5px;
+    padding: 5px 10px;
+    border: solid 1px #000000a0;
+}
+.badgeContainer h2{
+    position: relative;
+    top: -40px;
+    background: white;
+    display: inline-block;
+    padding: 3px 10px;
+    color: #CCA37F;
+}
+
+.badgeContent{
+    margin-top: -40px;
+}
+.badgeContainerGroup{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 40px;
+}
+
+.activityAchievementNameForBadges{
+    background: #333333e0;
+    color: white;
+    padding: 4px 12px;
+    font-size: 11px;
+    border-radius: 5px;   
+    display: flex;
+    gap:10px;
+}
+.activityAchievementNameForBadges:hover{
+    cursor: pointer;
+    background: #333333;
+}
+
+.activityAchievementNameForBadges img{
+    width: 12px;
+}
+
+
+.navButtons{
+    display: flex;
+    margin: 0 10px 10px;
+    gap: 5px;
+    margin-left: auto;
+    max-width: fit-content;
+}
+.navButtons button{
+    border: solid 1px gray;
+    border-radius: 3px;
+    font-size: 10px;
+    display: block;
+    max-width: fit-content;
+    font-family: Lato;
+    padding: 4px 8px;
+}
+
+.navButtons button:hover{
+    cursor: pointer;
+}
+
+.navButtons button.active{
+    background: salmon;
+    border: solid 1px salmon;
+    color:white
+}

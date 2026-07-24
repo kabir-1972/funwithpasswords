@@ -1,0 +1,47 @@
+<div style="display: block;">
+            <h3>Award Experience Points to Other People, who could solve your puzzle first</h3>
+            <p class='bountyGuideLine'>Experience Points would be cut from You and Awarded to People who can Solve this Puzzle. You can cancel the Bounty anytime you want. But the Experience Points once awarded to others cannot be refunded.</p>
+            <div class='awardDivForBounty Uniform'>
+            <div>Award <input name="bountyToEach" type='number' value="50"> Experience Points </div>
+            <div>To <input name="numberOfPeople" type='number' value="10"> People </div>
+            <p>A total of <span id='number' class='uniformCount'>500</span> Experience Points has been set up for this Bounty Reward.</p>
+            </div>
+
+            <div class='awardDivForBounty Three'>
+            <div>Award Experience Points To<br>People with Variations in the First Three</div>
+            <div class='encloseInputs'>
+            <div>First Solve: <input name='FirstBountyAwardThree' id='firstThree' type='number' value='250'></div>
+            <div>Second Solve: <input name='FirstBountyAwardThree' id='secondThree' type='number' value='200' ></div>
+            </div>
+            <div>Third Solve: <input name='FirstBountyAwardThree' id='thirdThree' type='number' value='150' ></div>
+            <div>Award <input name="bountyToEach" value="50"> Experience Points</div>
+            <div>To Each of the Next <input name="numberOfPeople" value="7"> People </div>
+            <p>A total of <span id='number' class='threeCount'>950</span> Experience Points has been set up for this Bounty Reward.</p>
+            </div>
+
+            <div class='awardDivForBounty Five'>
+            <div>Award Experience Points To<br>People with Variations in the First Five</div>
+            <div class='encloseInputs'>
+            <div>First Solve: <input name='FirstBountyAwardFive' id='firstFive' type='number' value='250'></div>
+            <div>Second Solve: <input name='FirstBountyAwardFive' id='secondFive' type='number' value='200' ></div>
+            </div>
+            <div class='encloseInputs'>
+            <div>Third Solve: <input name='FirstBountyAwardFive' id='thirdFive' type='number' value='150' ></div>
+            <div>Fourth Solve: <input name='FirstBountyAwardFive' id='fourthFive' type='number' value='100' ></div>
+            </div>
+            <div>Fifth Solve: <input name='FirstBountyAwardFive' id='fifthFive' type='number' value='100' ></div>
+            <div>Award <input name="bountyToEach" value="50"> Experience Points</div>
+            <div>To Each of the Next <input name="numberOfPeople" value="5"> People </div>
+            <p>A total of <span id='number' class='fiveCount'>1050</span> Experience Points has been set up for this Bounty Reward.</p>
+            </div>
+
+            <h4>Set Customizable Bounty Rewards</h4>
+            <div class='bountyButtons'>
+            <button>Customizable For First Three People To Solve</button>
+            <button>Customizable For First Five People To Solve</button>
+            </div>
+
+            <div class='submitBounty'>
+            <button>Submit Bounty</button>
+                </div>
+</div>

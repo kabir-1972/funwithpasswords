@@ -1,0 +1,20 @@
+<h4>Write the Condition Prompt.</h4>
+<p>Write what must be shown to the user to make him understand the condition imposed on the password. Can use a maximum of 600 characters.</p>
+<p style="font-size: 12px; color:blueviolet">In the last paragraph, enclose neccessary words in backticks to capture more attention from the user</p>
+<textarea rows="6" cols="60" id="DescriptionTextarea" class="customCharacterMappingTextArea">Find the one word that explains this: An artistic or literary representation in which the distinctive features or peculiarities of a person or subject are exaggerated or distorted to create a comic or grotesque effect.
+Password cannot contain the first four letters that is an `answer` to the following question [or riddle] in the positions `1,3,5,7` and must contain the next two letters in the position `2` and `4-6` starting from the beginning of the password.</textarea>
+<p id='wordCount'>411/600</p>
+<hr>
+<p class='bordered-corners'>Based on the Condition Prompt, the User must include [or must not include] some set of characters in the password. Set those Conditions. The characters in the character tab sewould be mapped with the positions in the position tab. A negative value in position means the character is not allowed there, where a positive value means it is allowed.
+The number of conditions must match the number of characters. Unlike other conditions, a comma cannot be considered as a character here, it serves as a delimiter between two characters.</p>
+<input placeholder="Input the characters where you want to impose the condition on [max 50 characters]" value="c,a,r,i,c,a" id="charactersToConsider"><p></p>
+<input placeholder="Input the positions where you want to impose the condition on [max 50 characters] " value="-1,-3,-5,-7,2,4-6" id="positionsToConsider"><hr>
+<input type="checkbox" name="position" checked>&emsp;Count positions starting from the beginning of the password<br>
+<input type="checkbox" name="position">&emsp;Count positions starting from the end of the password<br>
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<div>
+<p style="line-height: 25px;" id="firstLine">Password <span id='canOrNot'>cannot</span> contain the first four letters that is an <span id='mark'>answer</span> to the following question [or riddle] <span class='position'>in the positions <span id='mark'>1,3,5,7</span> and must contain the next two letters in the position <span id='mark'>2</span> and <span>4-6</span> starting from the beginning of the password.</p>
+<p id="secondLine">Find the one word that explains this: An artistic or literary representation in which the distinctive features or peculiarities of a person or subject are exaggerated or distorted to create a comic or grotesque effect.</p>
+</div>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('customCharacterMapping')">Apply Condition</button></div>

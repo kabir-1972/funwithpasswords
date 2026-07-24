@@ -1,0 +1,64 @@
+<div class='wordle'>
+</div>
+<div class='wordleWarning'>You need to insert a valid word</div>
+<div class="keyboard">
+            <div class="row">
+                <button onclick="typeKey('Q')">Q</button>
+                <button onclick="typeKey('W')">W</button>
+                <button onclick="typeKey('E')">E</button>
+                <button onclick="typeKey('R')">R</button>
+                <button onclick="typeKey('T')">T</button>
+                <button onclick="typeKey('Y')">Y</button>
+                <button onclick="typeKey('U')">U</button>
+                <button onclick="typeKey('I')">I</button>
+                <button onclick="typeKey('O')">O</button>
+                <button onclick="typeKey('P')">P</button>
+            </div>
+            <div class="row">
+                <button onclick="typeKey('A')">A</button>
+                <button onclick="typeKey('S')">S</button>
+                <button onclick="typeKey('D')">D</button>
+                <button onclick="typeKey('F')">F</button>
+                <button onclick="typeKey('G')">G</button>
+                <button onclick="typeKey('H')">H</button>
+                <button onclick="typeKey('J')">J</button>
+                <button onclick="typeKey('K')">K</button>
+                <button onclick="typeKey('L')">L</button>
+            </div>
+            <div class="row">
+                <button style="width:fit-content;font-size:14px" onclick="typeKey('Enter')">Enter</button>
+                <button onclick="typeKey('Z')">Z</button>
+                <button onclick="typeKey('X')">X</button>
+                <button onclick="typeKey('C')">C</button>
+                <button onclick="typeKey('V')">V</button>
+                <button onclick="typeKey('B')">B</button>
+                <button onclick="typeKey('N')">N</button>
+                <button onclick="typeKey('M')">M</button>
+                <button style="width:fit-content;font-size:14px" onclick="typeKey('Backspace')"><i class="fas fa-backspace"></i></button>
+            </div>
+</div>
+            <h4>Write the Condition Prompt.</h4>
+<p>Write what must be shown to the user to make him understand the condition imposed on the password. Can use a maximum of 450 characters.</p>
+<textarea rows="4" cols="50" id="DescriptionTextarea" class="CustomConditionTextArea">Solve the Wordle and Include the word in your password</textarea>
+<p id='wordCount'>119/450</p>
+<hr>
+<p>Based on the Condition Prompt, the User must include [or must not include] something in the password. Set those Conditions.</p>
+<p class='instructions'>A maximum length of <span id='number'>50</span> characters is allowed.</p>
+<input placeholder="Input the word that you want to set the condition upon [max 7 characters]" value="" id="wordToConsider"><p></p>
+<input type="checkbox" name="container" checked>&emsp;Cannot Contain the Word<br>
+<input type="checkbox" name="container">&emsp;Contains the Word<br>
+<h4>Input the range where this condition needs to be imposed.</h4>
+<p class="bordered-corners">Input the range using a hyphen. Using <b>1-</b> means from the first to the end. Using <b>-3</b> means the last 3 positions. Moreover, using <b>0-</b> means the starting of the password and <b>-0</b> means the end of the password. Any other format of input indicates the whole range.</p>
+<p class='instructions'>A maximum length of <span id='number'>50</span> characters is allowed. Cannot start or end with a comma(,)</p>
+<input placeholder="Input the range using a hyphen. Any other format of input indicates the whole range. " value="6-10" id="theRange"><p></p>
+<input type="checkbox" name="position" checked>&emsp;Positions counted from the beginning of the word<br>
+<input type="checkbox" name="position">&emsp;Positions counted from the end of the word<br>
+
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<div>
+<p style="line-height: 23px;" id="firstLine">Password <span id='canOrNot'>cannot</span> contain the word that is an <span id='mark'>answer</span> to the follwing question [or riddle] <span id='withinThePosition'>within the position</span> <span id='mark'>6-10</span> <span id='position'>counted from the beginning of the word</span></p>
+<p id="secondLine">Solve the Riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?</p>
+</div>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('wordle')">Apply Condition</button></div>
+</div>

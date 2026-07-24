@@ -1,0 +1,175 @@
+
+.verticalContainer{
+    background-color: #fff;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.35);
+    position: relative;
+    overflow: hidden;
+    width: 660px;
+    max-width: 90%;
+    min-height: 880px;
+    margin: auto;
+}
+
+.verticalContainer p:not(.inputHighlight):not(.toggle-top p):not(.toggle-bottom p):not(.simpleInfo):not(.timerParagraph){
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0.3px;
+    margin: 20px 0;
+}
+
+.verticalContainer span:not(.inputHighlight):not(#timer):not(.googlePrompt){
+    font-size: 17px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.verticalContainer a{
+    color: #512DA8;
+    text-decoration: none;
+    margin: 15px 0 10px;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.verticalContainer button:not(.passwordBtn):not(.passwordBtn2):not(.googleSignUp){
+    color: #fff;
+    background: #512da8;
+    font-size: 12px;
+    padding: 10px 45px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.verticalContainer button.hidden{
+    background-color: transparent!important;
+    border-color: #fff!important;
+}
+
+.verticalContainer form{
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 40px;
+    height: 100%;
+}
+
+.vertical-form-container{
+    position: absolute;
+    left: 0;
+    height: 50%;
+    width:100%;
+    transition: all 0.6s ease-in-out;
+}
+
+.vertical-sign-in{
+    left: 0;
+    z-index: 2;
+}
+
+.verticalContainer.active .vertical-sign-in{
+    transform: translateY(100%);
+}
+
+.vertical-sign-up{
+    left: 0;
+    opacity: 0;
+    z-index: 1;
+}
+
+.verticalContainer.active .vertical-sign-up{
+    transform: translateY(100%);
+    opacity: 1;
+    z-index: 5;
+    animation: move 0.6s;
+}
+
+@keyframes move{
+    0%, 49.99%{
+        opacity: 0;
+        z-index: 1;
+    }
+    50%, 100%{
+        opacity: 1;
+        z-index: 5;
+    }
+}
+
+.vertical-toggle-container{
+    position: absolute;
+    top: 50%;
+    left: 0;
+    height: 50%;
+    width: 100%;
+    overflow: hidden;
+    transition: all 0.6s ease-in-out;
+    border-radius: 150px 100px 0 0;
+    z-index: 10;
+}
+
+.verticalContainer.active .vertical-toggle-container{
+    transform: translateY(-100%);
+    border-radius: 0 0 150px 100px;
+}
+
+.vertical-toggle{
+    height: 100%;
+    background: linear-gradient(to right, #5c6bc0, #512da8);
+    color: #fff;
+    position: relative;
+    top: -100%;
+    height: 200%;
+    width: 100%;
+    transform: translateY(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.verticalContainer.active .vertical-toggle{
+    transform: translateY(50%);
+}
+
+.vertical-toggle-panel{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    top: 0;
+    transform: translateY(0);
+    transition: all 0.6s ease-in-out;
+}
+
+.toggle-bottom{
+    transform: translateY(-200%);
+    color:#ddd7d7;
+    top:-200px;
+}
+
+.verticalContainer.active .toggle-bottom{
+    transform: translateY(0);
+}
+
+.toggle-top{
+    top:200px;
+    transform: translateY(0);
+    color: #ddd7d7
+}
+
+.verticalContainer.active .toggle-top{
+    transform: translateY(200%);
+}
+.toggle-top p{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 30px;
+}

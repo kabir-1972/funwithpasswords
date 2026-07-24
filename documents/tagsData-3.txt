@@ -1,0 +1,109 @@
+<h4 id='geometry'>geometry</h4>
+<p>Geometry is a branch of mathematics that deals with the properties, measurements, and relationships of points, lines, angles, surfaces, and solids. There can be various forms of puzzles, <b>Shape Identification</b>, <b>Tangram Puzzles</b> (Use a set of geometric pieces to form specific shapes or pictures, requiring spatial reasoning and an understanding of geometric properties), <b>Area and Perimeter Challenges</b>, <b>Geometric Sequence</b>, <b>Angle Measurement and Mirror Image Puzzles</b>. If I include one example here:</p>
+<p id='conditionsContent'>You need seven geometric pieces, but you have six: five triangles and one square. If you use these pieces to form a larger square, what is the other shape that you need?</p>
+<p>A very usual tangram puzzle, the answer to this is a <span id='mark'>paralleogram</span>. For the solution, I woudl refer <a href="https://www.hand2mind.com/glossary-of-hands-on-manipulatives/tangrams#:~:text=The%20Tangram%20is%20a%20deceptively,many%20numerical%20and%20geometric%20concepts.">this</a>.</p>
+<hr><h4 id='golf'>golf</h4>
+<p>Golf is a precision sport where players use clubs to hit a small ball into a series of holes on a course in as few strokes as possible. Course Layouts, Scoring Challenges, Club Selection, Historical Events, Rules and Terminology and Trivia Questions can be a good help here.</p>
+<p id='conditionsContent'>You are on the fairway, 150 yards from the hole. The wind is strong, blowing against you, and the green is elevated. You have the following clubs available:
+<span class='riddle'>7-Iron: Ideal for 140 yards with moderate wind<br>6-Iron: Ideal for 160 yards with moderate wind<br>8-Iron: Ideal for 130 yards with moderate wind</span>
+Which club should you choose to best reach the green given the conditions?</p>
+<p><span id='mark'>6-Iron</span> is the best choice here. Add it to your password.</p>
+<hr><h4 id='graph-theory'>graph-theory</h4>
+<p>Graph theory is a branch of mathematics focusing on the study of graphs, which are mathematical structures used to model pairwise relations between objects. A graph consists of vertices (nodes) connected by edges (lines).</p>
+<p><img src="images/tagActivity/graph-puzzle.svg" width="200px">Find the path starting from A to I, with the least weight from the graph and add it to your password.</p>
+<p>If you try yourself, you shall find the answer to be <span id='mark'>ABHI</span> to be least weighted path.</p>
+<hr><h4 id='grid-deduction'>grid-deduction</h4>
+<p>Grid deduction involves solving puzzles or problems by analyzing and deducing information within a grid structure. This approach is used in various types of puzzles, including logic puzzles, Sudoku, and nonograms, where participants use given clues to fill in or solve a grid-based problem. Popular examples include Sudoku, Nonogram, Logic Grid Puzzles, Kakuro, Futoshiki, Battleship etc. I can show you a simple example on these:</p>
+<p id='conditionsContent'>You have a 4x4 grid with four people (Alice, Bob, Charlie, and Dana) and four favorite colors (Red, Blue, Green, Yellow). Use the clues to determine who likes which color.
+<span class='riddle'>Alice does not like Blue or Green.<br>
+Bob likes either Red or Yellow.<br>
+Charlie's favorite color is not Green.<br>
+Dana likes the color that Bob does not.
+</span>Include the favorite color of Dana in your password.</p>
+<p>I won't expose the whole solution, but the favorite color of Dana is <span id='mark'>green</span>.</p>
+<h2>H</h2>
+<hr><h4 id='haiku'>haiku</h4>
+<p>A haiku is a traditional form of Japanese poetry characterized by its simplicity and brevity. It typically consists of three lines with a syllable pattern of 5-7-5.</p>
+<p id='conditionsContent'>
+The following haiku explains a shrub, what is it? Add it to your password.
+<span class='riddle'>
+Rolled by wind<br>
+Fall in the field, burn like hell<br>
+Brown but pale</span></p>
+<p>A <span id='mark'>tumbleweed</span> it is.</p>
+<hr><h4 id='hinduism'>hinduism</h4>
+<p>Hinduism is one of the world's oldest religions, originating in the Indian subcontinent. It encompasses a wide variety of beliefs, practices, rituals, and philosophies. Mythological Quizzes, Symbolism Riddles, Matching Puzzles, Sacred Text Excerpts, Temples and Architecture and Logic Grids on Beliefs might be some of the best ways to create this puzzle.</p>
+<p id='conditionsContent'><span class='riddle'>Riddle: I am known as the remover of obstacles,<br>With an elephant head and a human body.<br>I am the son of Shiva and Parvati,<br>Worshipped first at every ceremony.</span></p>
+<p>If you have knowledge about this, you know this is going to be <span id='mark'>Ganesha</span>.</p>
+<hr><h4 id='history'>history</h4>
+<p>History is the study of past events, particularly those involving human societies. A number of ways persists to create puzzles based on history: Historical Timeline, Famous Figures Match, Historical Events Crossword, Fact or Fiction, Date Deduction, Who Am I?
+If I want to share, I can create something like this:</p>
+<p id='conditionsContent'>I have an autobiography titled 'Long Walk to Freedom'. Include my first name in your password, in small cases.</p>
+<p>Everyone knows it's Nelson Mandela. Include <span id='mark'>nelson</span> in your password to proceed.</p>
+<hr><h4 id='hockey'>hockey</h4>
+<p>For questions based on hockey, as I can show:</p>
+<p id='conditionsContent'>In ice hockey, your team is in a close game and needs to make a line change. You have the following options for line changes:
+<span class='riddle'>Option A: Replace your top two forwards with fresh players to boost offensive pressure.<br>Option B: Replace your top two defensemen to strengthen your defensive zone.<br>Option C: Replace one forward and one defenseman to balance both offense and defense.</span>Which option would be the best choice if your team is trailing by one goal with 5 minutes left in the game? Include the option in your password. </p>
+<p>The option <span id='mark'>A</span> is the answer here.</p>
+<hr><h4 id='homograph'>homograph</h4>
+<p>A homograph is a type of homonym where words are spelled the same but have different meanings. They can be pronounced the same or differently depending on their meaning. You can create several types of puzzles based on this: Homograph Matching, Homograph Identification and more interestingly Homograph Crossword too. If I create one, I can show:</p>
+<p id='conditionsContent'>
+<span class='riddle'>The soldier used a ______ to take most of the enemies down.<br>
+After a long day, I began to ______.<br>
+The conductor will ______ the orchestra during the performance.</span><br>
+For the answers are all homohpone, the clues are as follows:<br>
+The first blank takes a word, that is considered a ritual of submission and respect. The second one is a word that the cycles run on. For the third, it is the name of a metal.<br>
+Combine all these three words and add them to your password.</p>
+<p>A clever understanding finds the answer to be <span id='mark'>bowtirelead</span>, that is necessary to be in the password.</p>
+<hr><h4 id='homonym'>homonym</h4>
+<p>A homonym is a word that has the same spelling or pronunciation as another word but has a different meaning. It is the most interesting puzzle tag I have ever met. Homonyms can be categorized into two main types:<br>
+<b>Homographs</b> Words that are spelled the same but have different meanings and may have different pronunciations (e.g., "lead" as in to guide, and "lead" as in the metal).<br>
+<b>Homophones</b>: Words that sound the same but have different meanings and may have different spellings (e.g., "flour" and "flower").</p>
+<p>Based on these two categories you can set puzzles as you want.</p>
+<hr><h4 id='homophone'>homophone</h4>
+<p>A homophone is a type of homonym where two or more words sound the same but have different meanings and often different spellings. To create such puzzle, you can use Homophone Matching Puzzle, Homophone Crossword, Homophone Riddle and also Homophone Fill-in-the-Blanks (probably the most childlish one), Homophone Scramble and Homophone Story (a short story or passage where certain words are replaced with homophones). If I create an example for you:</p>
+<p id='conditionsContent'>Consider the following sentence:<br>
+<span class='riddle'><b>She wore a ______ in her hair.</b></span>The word is a homophone to a word that has a meaning 'a main branch of a tree'. Remove the vowels of the word from your password.</p>
+<p>The word can be trunk, limb or bough. Since only the last one has a homophone, then the word is <span id='mark'>bow</span>. Remove the vowel <span id='mark'>o</span> from the password.</p>
+<hr><h4 id='humor'>humor</h4>
+<p>Humor is the quality of being amusing, entertaining, or funny, especially in speech, writing, or situations. Though not typically used, even there are ways to use this tag for puzzles that is based upon situations like Humorous Riddles, Pun-Based Word Puzzles, Comedic Situations in Story Puzzles or Joke Quizzes. If I say something unfunny, but sarcastic, I can add the tag too. As like:</p>
+<p id='conditionsContent'><span class='riddle'>A: Why don't skeletons fight each other?<br>B: Because, they don't have the ___.</span>The blank is to be replaced by a four-letter word, pluralized, a part of human digestive system that they physically lack too.</p>
+<p><span id='mark'>guts</span> is what I was looking for.</p>
+<h2>I</h2>
+<hr><h4 id='image'>image</h4>
+<p>Any puzzle that has an image is recommended to have this tag attached to it. It is a vast tag and necessarily includes all other tags as a more precise mention to explain puzzles. </p>
+<hr><h4 id='islam'>islam</h4>
+<p>Islam is a monotheistic religion founded on the teachings of Prophet Muhammad in the 7th century CE, who is considered the final prophet in a long line of messengers from God. The followers of Islam, known as Muslims, believe in one God (Allah in Arabic) and follow the guidance of the Quran, the holy book of Islam. The Five Pillars of Islam—faith, prayer, charity, fasting during Ramadan, and pilgrimage to Mecca—are central practices in the life of a Muslim. Quizzes on Islamic History, Identify Pillars of Islam, Famous Islamic Sites, Verses of the Quran, Prophet Stories and Cultural Practices are some of the best choices of Islam-based quizzes.</p>
+<p id='conditionsContent'>Situation: Match each action to the correct Pillar of Islam:
+<span class='riddle'>Donating money to help those in need.<br>
+Fasting from dawn to sunset during a holy month.<br>
+Declaring belief in the oneness of God and Muhammad as His prophet.<br>
+Performing ritual prayers five times a day.<br>
+Making a pilgrimage to Mecca if financially and physically able.<br></span>
+where the actions are: Zakat, Sawm, Hajj, Salat, Shahada.</p>
+<p>If we include the actions together in the order they need to be, <span id='mark'>zakat,sawm,shahada,salat,hajj</span> needs to be in the password.</p>
+<h2>J</h2>
+<hr><h4 id='jigsaw-puzzle'>jigsaw-puzzle</h4><p>A jigsaw puzzle is a tiling puzzle that requires assembling numerous interlocking pieces to form a complete picture. Each piece usually has a small part of an image, and when properly assembled, they reveal the full picture. There can be various ways you can create a jigsaw puzzle, try some of them by your own.</p>
+<h2>K</h2>
+<hr><h4 id='knowledge'>knowledge</h4>
+<p>Knowledge refers to the facts, information, and skills acquired through experience, education, and understanding. As it is easily understandble, it is a vast tag and has many tags to follow. You can ask trivia quizzes, knowledge based puzzles, crossword puzzles, deduction games, educational puzzles, general knowledge puzzles and more of such thing. Use this tag as a parent tag to other child tags.</p>
+<h2>L</h2>
+<hr><h4 id='language'>language</h4>
+<p>Language is a system of communication used by a particular community or country, consisting of words, grammar, and syntax used in speech, writing, or other symbolic forms. It can be spoken, written, sign or even programming language. To create puzzles based on this, we can have Word Search and Crosswords, Language Translation Puzzles, Anagram and Word Scramble, Rebus Puzzles, Language Logic Puzzles, Riddles and Wordplay, Language-Based Escape Rooms, Ciphers and Codes etc. It is closedly related to linguistics, but still maintain a thin difference. I can mention an example here:</p>
+<p id='conditionsContent'>If Peace is Paz in one lanuage, what is agua then for in English? Include the English-form of the word in the password. </p>
+<p>The English word of the word agua is <span id='mark'>water</span> being translated from Spanish.</p>
+<hr><h4 id='lateral-thinking'>lateral-thinking</h4>
+<p>Lateral Thinking is a problem-solving approach that involves thinking creatively or "outside the box" to find solutions that aren't immediately obvious. It contrasts with traditional, logical thinking by encouraging unconventional and innovative ideas. There are several forms of lateral thinking like: Reversal, Breaking Patterns, Analogy, Alternative Use. Examples can be like Unconventional Riddles, Lateral Thinking Puzzles, Reverse Thinking Challenges, Creative Problem Scenarios, Something's Missing, Pattern-Breaking Puzzles etc. A clear demonstration can be thus:</p>
+<p id='conditionsContent'>
+A detective is called to investigate a peculiar case. A man is found hanging in a completely empty, locked room with no furniture, no windows, and no visible means for him to have climbed up to the height from which he is hanging. The detective thought and thought and found a substance that possibly the man had used to reach himself to such a height.<br>
+What be that object?</p>
+<p><span id='mark'>ice</span> is the answer I want to be here.</p>
+<hr><h4 id='latin-sqaure'>latin-sqaure</h4>
+<p>A <a href="https://en.wikipedia.org/wiki/Latin_square">Latin square</a> is an n x n grid filled with n different symbols, each occurring exactly once in each row and column. It's a mathematical structure used in combinatorial design theory, experimental design, and puzzle creation. Such puzzles can be Sudoku Variations, Magic Square, Color Puzzle, Letter Puzzles and Experimental Desgin Puzzle and so on. Mostly based upon images, here is a latin square short puzzle that you can use for further understanding.</p>
+<p id='conditionsContent'>Using the numbers \(1,2,3,4\) in how many ways can you fill up a \(4\times 4\) grid so that there are no repetitions in any horizontal, vertical and diagonal sub-grid? Include the answer in your password.</p>
+<p>Being inspired from <a href="https://puzzling.stackexchange.com/questions/122460/how-many-4x4-latin-squares-are-there">here</a>, there can be \(48\) such ways. </p>
+<hr><h4 id='linguistics'>linguistics</h4>
+<p>Linguistics is the scientific study of language and its structure. It involves analyzing language form, language meaning, and language in context. Linguistics covers various subfields, including phonetics, phonology, morphology, syntax, semantics, and pragmatics. To create such puzzles, you can use Wordplay and Puns, Syntax Challenges, Phonetics and Phonology Puzzles:, Morphological Analysis, Semantic Puzzles, Language Transformation and Pragmatics and Contextual Clues. I can add an example of a password I have created by my own:</p>
+<p id='conditionsContent'>From all the five words below, find all the root words, remove the words that has less than two vowels and join them together after arranging lexicographically.
+<span class='riddle'>Unhappiness, Reconsideration, Disrespectful, Bilingual</span></p>
+<p>The root words are happy, consider, respect, lingual. After removing words that has less than two vowels and joining them after arranging lexicographically, we have <span id='mark'>considerlingual</span> that is to be added in the password.</p>

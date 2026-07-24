@@ -1,0 +1,665 @@
+body{
+    font-family: Catamaran;
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    overflow-x: hidden;
+}
+a:not([id="footerlinks"]){
+    text-decoration: none;
+    color:black;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: #171717;
+    z-index: 5;
+    position: fixed;
+    top: 0;
+}
+
+.rightHeader {
+    flex: 0 0 30%;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+}
+.leftHeader{
+    flex: 0 0 22%;
+    margin-left: 10%;
+}
+.rightHeaderContent{
+    display: flex;
+    font-weight: 700;
+}
+.rightHeaderLinks{
+    display: block;
+    padding:13px
+}
+
+.rightHeaderLinks:hover{
+    background: #000000;
+    
+}
+.middleHeader {
+    flex: 0 0 30%;}
+
+.headerImages {
+    display: flex;
+    gap: 10px;
+}
+
+img {
+    display: block;
+}
+.logo-svg{
+    max-width: 3.5vh;
+    padding: 10px;
+}
+
+.header-svg{
+    max-width: 20vh;
+}
+.bunchOfSections{
+    display: flex;
+    min-height: 100vh;
+    margin-top: 100px;
+    position: relative;
+    background: white;
+}
+
+.leftSection{
+    float: left;
+    flex:2;
+    padding: 30px;
+    max-width: 200px;
+    padding-right: 0;
+    background: white;
+
+}
+.leftSection a{
+    margin-top: 3px;
+    display: block;
+    padding: 3px 0px;
+    margin-left: 30px;
+    font-size: 13px;
+    border-radius: 5px 0 0 5px;
+}
+.leftSection #active{
+    background: antiquewhite;
+    font-weight: 600;
+}
+
+.leftSection a:hover{
+    background: antiquewhite;
+}
+
+.leftSectionPuzzleControls p{
+    font-size: 13px;
+}
+
+.middleSection{
+    border-left:solid 1px darkcyan;
+    border-top: solid 1px darkcyan;
+    border-right:solid 1px darkcyan;
+    flex: 3;
+}
+
+.middleSectionContent{
+    width: 95%;
+    margin: auto;
+    position: relative;
+}
+
+.imageClass input{
+    font-family: Catamaran;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.imageClass button{
+    font-family: Catamaran;
+    float:right;
+    outline: none;
+    border:solid 1px black;
+    border-radius: 3px;
+    padding: 2px 5px;
+}
+
+.imageClass button:hover{
+    cursor:pointer;
+    background: aliceblue;
+    outline: none;
+
+}
+
+.lowermiddleSectionContent{
+    font-size: 13px;
+    width:90%;
+    margin: auto;
+    position: relative;
+    left:0;
+    padding-top: 10px;
+}
+
+.spinner {
+    border: 3px solid lightblue;
+    border-top: solid 3px darkslategrey;
+    border-radius: 50% !important;
+    width: 25px!important;
+    height: 25px;
+    animation: spin 1s linear infinite;
+    padding: 0;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.rightSectionContent{
+    width:98%;
+    margin: auto;
+}
+
+.rightSection{
+    max-width: 360px;
+    font-size: 14px;
+    background: white;
+}
+
+.rightSectionBody{
+    padding: 0 3px;
+}
+
+.rightSectionBody h2{
+    color: #313942;
+    font-weight: 800;
+    width: fit-content;
+    margin: 10px auto;
+}
+
+.rightSectionBody p{
+    font-size: 12.5px;
+}
+
+#number{font-family: Lato;}
+
+.instructionPanel{
+    max-width: fit-content;
+    margin: auto;
+    font-size: 13px;
+    background: lavender;
+    padding: 0 50px;
+}
+
+#footerlinks a{
+    color:antiquewhite;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.left i{
+    color:white;
+}
+.left i:hover{
+    color:cyan;
+}
+.leftSectionBtn img,.rightSectionBtn img{
+    cursor: pointer;
+    display: none;
+}
+
+.rightSectionBtn img{
+    position: sticky;
+    top: 100px;
+}
+
+.closeBtn{
+    padding: 0px 4px;
+    background: rgb(245 98 119);
+    font-family: "Font Awesome 6 Free";
+    font-size: 20px;
+    margin: 10px 0px;
+    float: right;
+    display: none;
+}
+.closeBtn:hover{
+    cursor: pointer;
+}
+
+.rightSectionContent .closeBtn{
+    float:left;
+}
+
+h4{
+    font-size: 17px;
+    font-weight: 800;
+}
+.rightSection img{
+    width: 100px;
+    margin: auto;
+}
+.rightSection h1{
+    color: #313942;
+    text-align: right;
+    margin-right: 10px;
+}
+.middleSection hr{
+    border-top: solid 1px black;
+}
+.middleSectionContent h1{
+    text-align: right;
+    color: #313942;
+    margin-bottom: 0px;
+}
+
+
+.navButtons{
+    display: flex;
+    gap: 5px;
+    margin-left: auto;
+    max-width: fit-content;
+}
+.navButtons button{
+    border: solid 1px gray;
+    border-radius: 3px;
+    font-size: 10px;
+    display: block;
+    max-width: fit-content;
+    font-family: Lato;
+    padding: 4px 8px;
+}
+
+.navButtons button:hover{
+    cursor: pointer;
+}
+
+.navButtons button.active{
+    background: salmon;
+    border: solid 1px salmon;
+    color:white
+}
+
+.puzzle{
+    background: aliceblue;
+    padding: 5px;
+    margin: 20px 0;
+}
+
+.firstRow,.accessoryData{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.puzzle img{
+    width: 25px;
+}
+
+.badged{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.data:not(.badges){
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    text-align: center;
+}
+
+.accessoryData{
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+.position{
+    width: 40px;
+    text-align: center;
+}
+
+.name{
+    width: 25%;
+    overflow-y: hidden;
+    overflow-x: auto;
+    text-align: center;
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.smallImage{
+    width: 15px!important;
+    margin: 5px auto;
+}
+.firstRow #number{
+    font-weight: 600;
+}
+.badges{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.criteria{
+    border: solid 1px black;
+    padding: 3px 5px;
+    border-radius: 5px;
+    width: fit-content;
+    margin: 10px 10px 10px auto;
+    display: flex;
+    font-size: 12px;
+    gap: 10px;
+}
+
+.criteria div, .criteria button{
+    padding: 2px 5px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Catamaran;
+    border: none;
+    font-size: 11px;
+}
+
+.activeTab{
+    background: #9ec7ff;
+}
+
+.heading{
+    font-size: 13px !important;
+    margin: 10px !important;
+    font-weight: 500;
+    text-align: center;
+}
+.heading a{
+    color: hotpink
+}
+
+.firstColumn{
+    font-size: 11px;
+    padding-right: 10px;
+    border-right: solid 1px black;
+    color: #636363;
+}
+
+.firstColumn>div{
+    display: flex;
+    flex-direction: column;
+}
+
+.firstColumn #number{
+    text-align: center;
+}
+
+.firstColumn p{
+    margin: 3px 0;
+    text-align: center;
+}
+
+.puzzleName{
+    font-size: 18px;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.tag{
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 5px;
+    background: #BEE1F3;
+    border-radius: 5px;
+    color: #000080;
+    width:fit-content;
+    white-space: nowrap;
+}
+
+.description{
+    font-size: 12px;
+}
+
+.thirdColumn{
+    font-size: 12px;
+    color: #404040;
+}
+
+
+.authorData{
+    display: flex;
+    gap: 5px;
+}
+
+.secondRow, .thirdRow{
+    width: fit-content;
+    display: flex;
+    margin-left: auto;
+    margin-right: 10px;
+    gap: 5px;
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.puzzleActivity{
+    font-weight: 700;
+}
+
+.bountyData{
+    display: flex;
+    gap: 5px;
+    position: relative;
+    top: -1px;
+    align-items: center;
+}
+
+.bountyData img{
+    width: 15px!important;
+}
+
+.listOfTags{
+    line-height: 35px;
+}
+
+.watchedTags{
+    min-height: 200px;
+    border: solid 1px #c2c2c2;
+    margin-bottom: 50px;
+}
+
+.watchedTagsContent{
+    margin: 0 10px;
+}
+
+.tagHeading{
+    width: 100%;
+    background: #eae8e8;
+    margin: 0;
+    padding: 4px 0;
+    display: flex;
+}
+.tagHeading span{
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.tagHeading>span:nth-of-type(2){
+    width: fit-content;
+    margin-left: auto;
+    display: flex;
+    margin-right: 10px;
+    font-size: 12px;
+}
+
+.ignored{
+    opacity: 0.5;
+}
+
+.watched{
+    background: #fbf0e2;
+}
+
+.resultsPerPage{
+    display: flex;
+    width: fit-content;
+    margin-left: auto;
+    align-items: baseline;
+    gap: 5px;
+}
+
+.searchBar{
+    margin: auto;
+    width: 85%;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+}
+
+.searchBar input{
+    font-family: Catamaran;
+    width: 100%;
+    border: none;
+    border-bottom: solid 1px #636363;
+}
+
+.searchBar button{
+    cursor: pointer;
+}
+.searchBar input:focus{
+    outline: none;
+}
+
+.searchRules{
+    position: absolute;
+    width: 100%;
+    z-index: 2;
+    background: beige;
+    padding: 0 4px;
+    border: solid 1px #636363;
+    border-radius: 5px;
+    display: none;
+}
+
+
+.searchStatement{
+    background: aliceblue;
+    padding: 6px 10px;
+    border: solid 1px navy;
+}
+
+.noPuzzleFound>p{
+    font-size: 30px;
+    font-weight: 800;
+    color: #313942;
+    text-align: center;
+}
+
+.noPuzzleFound{
+    display: flex;
+    width: fit-content;
+    margin: auto;
+}
+
+
+.criteria::-webkit-scrollbar {
+    width: 8px;
+    height: 12px;
+}
+
+.criteria::-webkit-scrollbar-track {
+    background: #e0f2e9; 
+    border-radius: 10px;
+    width: 95%;
+}
+
+
+.criteria::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #4caf50, #81c784);
+    border-radius: 10px;
+    border: 2px solid #e0f2e9;
+}
+
+.criteria::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #388e3c, #66bb6a);
+}
+
+
+
+.tagDiv{
+    position: absolute;
+    top: 30px;
+    background: aliceblue;
+    padding: 10px;
+    border: solid 2px #3139425e;
+    border-radius: 5px;
+    z-index: 2;
+    max-width: 240px;
+}
+.tagInfo{
+    display: flex;
+    font-size: 12px;
+}
+.tagInfo>span:nth-of-type(2){
+    margin-left: auto;
+}
+.tagDescription{
+    font-size: 11px;
+    min-height: 60px;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.tagButton button{
+    padding: 5px;
+    font-size: 11px;
+    font-weight: 500;
+    border-radius: 5px;
+    font-family: Catamaran;
+    display: flex;
+    gap:5px;
+    align-items: center;
+    justify-content: center;
+    border: solid 1px #00000060;
+    cursor: pointer;
+}
+
+.tagButton{
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.tagButton>button:first-of-type{
+    background: beige;
+}
+
+.tagDivSquare{
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-left: solid 2px #3139425e;
+    border-top: solid 2px #3139425e;
+    top: 3px;
+    left: 50%;
+    transform: translate(-50%, 0%) rotate(45deg);
+    background: aliceblue;
+}
+
+.tagDivSquareCapsule{
+    position: absolute;
+    min-width: 100%;
+    min-height: 12px;
+    top: -12px;
+    left: 0;
+}
+
+
+.leftSection a{
+    display: flex;
+    gap: 10px;
+}
+.leftSection svg{
+    position: relative;
+    top: -1.5px;
+}

@@ -1,0 +1,35 @@
+            <div class="row">
+                <button onclick="typeKey('Q')">Q</button>
+                <button onclick="typeKey('W')">W</button>
+                <button onclick="typeKey('E')">E</button>
+                <button onclick="typeKey('R')">R</button>
+                <button onclick="typeKey('T')">T</button>
+                <button onclick="typeKey('Y')">Y</button>
+                <button onclick="typeKey('U')">U</button>
+                <button onclick="typeKey('I')">I</button>
+                <button onclick="typeKey('O')">O</button>
+                <button onclick="typeKey('P')">P</button>
+            </div>
+            <div class="row">
+                <button onclick="typeKey('A')">A</button>
+                <button onclick="typeKey('S')">S</button>
+                <button onclick="typeKey('D')">D</button>
+                <button onclick="typeKey('F')">F</button>
+                <button onclick="typeKey('G')">G</button>
+                <button onclick="typeKey('H')">H</button>
+                <button onclick="typeKey('J')">J</button>
+                <button onclick="typeKey('K')">K</button>
+                <button onclick="typeKey('L')">L</button>
+            </div>
+            <div class="row">
+                <button style="width:fit-content;font-size:14px" onclick="typeKey('Enter')">Enter</button>
+                <button onclick="typeKey('Z')">Z</button>
+                <button onclick="typeKey('X')">X</button>
+                <button onclick="typeKey('C')">C</button>
+                <button onclick="typeKey('V')">V</button>
+                <button onclick="typeKey('B')">B</button>
+                <button onclick="typeKey('N')">N</button>
+                <button onclick="typeKey('M')">M</button>
+                <button style="width:fit-content;font-size:14px" onclick="typeKey('Backspace')"><i class="fas fa-backspace"></i></button>
+            </div>
+</div>

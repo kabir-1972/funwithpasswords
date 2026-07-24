@@ -1,0 +1,258 @@
+
+.rightHeaderAccount{
+    display: flex;
+    gap:15px;
+    align-items: center;
+    font-size: 11px;
+}
+.headerInfo{
+    display: flex;
+    gap: 10px;
+    color:white;
+    font-family: Lato;
+    padding: 12px 5px 11px 5px;
+
+}
+.headerBadges{
+    display: flex;
+    gap: 10px;
+}
+.headerInfo img:not(.profileImage){
+    width: 10px!important;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.profileImage{
+    width: 30px;
+}
+.headerInfo>div,.headerBadges>div{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.headerInfo>div{
+    gap:8px;
+}
+.bronzeNumber{color:#CCA37F;}
+.silverNumber{color:#A9ADB1;}
+.goldNumber{color:#D6A100;}
+
+#leftLinks img{
+    width:20px;
+    position: relative;
+    top: 4px;
+    user-select: none;
+}
+
+.message{
+    background: #18864B;
+    min-width: 13px;
+    padding: 1px 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 5px;
+    position: relative;
+    font-size: 11px;
+    font-family: Lato;
+}
+.inboxMessageCount{
+    top: -5px;
+    left: -8px;
+}
+
+.achievementMessageCount{
+    top: -5px;
+    left: -8px;
+}
+.inbox,.achievements{
+    position: relative;
+    top: -2px;
+    display: flex;
+    left: 12px;
+    gap: 0;
+}
+.inboxContainer,.achievementContainer{
+    padding:18px 5px 17px 0;
+    background: rgb(23,23,23);
+    cursor: pointer;
+}
+.inboxContainer:hover{
+    background: #35383a!important;
+}
+
+.achievementContainer:hover{
+    background: #35383a!important;
+}
+
+.inboxAndAchievements{
+    display: flex;
+}
+.headerInfo>div:nth-of-type(2) img{
+    width:15px;
+}
+.messageTitle{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.messageLists{
+    font-size: 11px;
+    max-height: 300px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: none;
+    font-size: 11px;
+    position: fixed;
+    z-index:2;
+    background: #f5f5f5;
+    top:53px;
+    width:350px;
+    right: 0;
+}
+
+.inboxLink{
+    display: flex;
+    margin-left: auto;
+    width: fit-content;
+    margin-right: 5px;
+}
+
+.achievementLists{
+    font-size: 11px;
+    position: fixed;
+    z-index:2;
+    background: #f5f5f5;
+    top:53px;
+    width:350px;
+    max-height: 300px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    display: none;
+    right: 0;
+}
+
+.achievementLists h3,.messageLists h3{
+    color:#6b47b3;
+    margin-left: 10px;
+}
+.messageTitle i{
+    scale: 1.3;
+}
+.messageTitle>p{
+    margin: 0;
+    margin-left: auto;
+    margin-right: 3px;
+}
+.messageTitle h5{
+    font-size: 12px;
+    margin: 0;
+}
+
+.messageBody>p{
+    margin: 5px;
+}
+.messages{
+    margin-left: 10px;
+    margin-top: 5px;
+    padding: 5px 0;
+    border-top: solid 1px black;
+}
+
+.messages:first-of-type{
+    border: none;
+}
+
+#read{
+    font-weight: normal;
+}
+.markPrompt{
+    display: flex;
+    align-items: center;
+    margin-right: 5px;
+
+}
+.markPrompt>span{
+    margin-left: auto;
+}
+#active{
+    cursor: pointer;
+}
+#inactive{
+    opacity: 0.5;
+}
+.activeContainer{
+    background: #313942;
+}
+.opaque{
+    opacity: 0;
+}
+.headerInfo:hover{
+    cursor: pointer;
+    background: #35383a!important;
+}
+
+.messages h4{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: brown;
+}
+.experiencePointsDiv{
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.experiencePointsDiv a{
+    color: brown!important;
+    font-size: 13px;
+}
+.experiencePointsDiv img{
+    width: 15px;
+}
+.experiencePointsDiv div{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin-left: auto;
+}
+.experiencePointsDiv span{
+    font-weight: 600;
+    font-family: Lato;
+}
+
+.achievementLists::-webkit-scrollbar,.messageLists::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.achievementLists::-webkit-scrollbar-track, .messageLists::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+.achievementLists::-webkit-scrollbar-thumb, .messageLists::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+    border: 3px solid #f1f1f1;
+}
+
+.achievementLists::-webkit-scrollbar-thumb:hover, .messageLists::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+.achievementLists::-webkit-scrollbar-button, .messageLists::-webkit-scrollbar-button {
+    display: none;
+}
+
+@media (max-width: 365px){
+    .achievementLists, .messageLists{
+        margin-left: auto;
+        left:0;
+        right: auto;
+        width: 100%;
+    }
+}

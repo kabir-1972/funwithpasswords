@@ -1,0 +1,88 @@
+<h4 id='pattern'>pattern</h4>
+<p>A Pattern is a repeated or recurring sequence of elements, such as numbers, shapes, colors, or behaviors, that follows a specific rule or set of rules. Patterns are fundamental in mathematics, art, nature, and everyday life and are used to predict and understand regularities. To create puzzles based on patters, you can consider Number Patterns, Visual Patterns, Logic Sequences, Word Patterns and Sudoku and Similar Grids. As an example, you can puzzles like this:</p>
+<img src="images/tagActivity/pattern-puzzle.svg"><br>
+<p id='conditionsContent'>Fill the square with the number that you need and input that number in your password.</p>
+<p>The number at the middle of the square is the summation of the numbers at the diagonals at different bases. The first one is on base-2, second is on base-3, third is on base-4 and the last one needs to be on base-5. The sum 26 is written as <span id='mark'>101</span> in a base-5 system, which needs to be included in the password.</p>
+<hr><h4 id='phonetics'>phonetics</h4>
+<p>Phonetics is the branch of linguistics that studies the sounds of human speech. It focuses on the physical aspects of speech sounds, including their production (articulatory phonetics), their transmission (acoustic phonetics), and their perception (auditory phonetics). To create puzzles based on phoentics, consider Sound Identification, Phonetic Transcription Challenges, Sound Matching, Minimal Pairs, Accent and Dialect Recognition and Phonetic Word Searches.</p>
+<p id='conditionsContent'>Include the word that has the phonetic symbol /tʃæt/ associated with it.</p>
+<p><span id='mark'>chat</span> is the word here.</p>
+<hr><h4 id='physics'>physics</h4>
+<p>My most favorite tag, physics is the branch of science that studies matter, energy, and the fundamental forces of nature. It explores concepts such as motion, force, energy, momentum, electricity, magnetism, waves, and the behavior of particles, aiming to understand how the universe behaves. Motion and Force Problems, Energy Conservation Puzzles, Electric Circuit Challenges, Optics and Light Puzzles and Gravity and Orbit Challenges are some of the best types of puzzles based on physics.</p>
+<img src="images/tagActivity/experiment.svg">
+<p id='conditionsContent'>What must be replaced by the above question mark? Add that to your password.</p>
+<p>This is a famous experiment conducted by Isaac Newton in 1686, where he divided a heterochromatic white light into its several monochromatic components with the help of a <span id='mark'>prism</span>.</p>
+<hr><h4 id='poetry'>poetry</h4>
+<p>Poetry is a literary form that uses rhythmic and often metaphorical language to express emotions, ideas, or stories. It typically employs various devices such as rhyme, meter, and imagery to create a sense of beauty, depth, and resonance. Rhyme Recognition, Poem Completion, Poetry Anagrams, Imagery Interpretation and Form Identification are some of the types of puzzles based on poetry that you can make.</p>
+<p id='conditionsContent'>Arrange the following two words that fill up the blanks in lexicographical order and add them to your password:
+<span class='riddle'>All that we see or ___<br>Is but a ___ within a dream.</span>It is poem by Edgar Allan Poe.</p>
+<p>The first blank is seem and the second is dream. The password needs to contain <span id='mark'>dreamseem</span> in it.</p>
+<hr><h4 id='politics'>politics</h4>
+<p>Politics refers to the activities, actions, and policies used to gain and hold power in a government or to influence the distribution of resources and decision-making processes in a society. Political Trivia, Elections and Voting Scenarios, Political Geography, Political Debate and Legislative Processes are some of the best forms of Political Puzzles that you can think about.</p>
+<p id='conditionsContent'>An American President once visited a country in 2000 that was termed as a bottomless basket by another American Politician. Name that country.</p>
+<p>Bill Clinton visited <span id='mark'>Bangladesh</span> in 2000, that was called bottomless basket by Henry Kissinger.</p>
+<hr><h4 id='polyomino'>polyomino</h4>
+<p>A polyomino is a plane geometric figure formed by joining one or more equal squares edge to edge. The term "polyomino" comes from combining "poly-" (many) and "omino" (from "domino," a shape made of two squares). Polyominoes are a type of tessellation and can be classified by the number of squares they contain, such as monominoes (1 square), dominoes (2 squares), trominoes (3 squares), and so on. Tiling Puzzles, Polyomino Arrangement, Pattern Recognition, Covering Problems and Polyomino Puzzles are some sort of those puzzles that you can create.</p>
+<img src="images/tagActivity/pentaminoes.svg"><br>
+<p id='conditionsContent'>Using the pentominoes in the above image, what is the least size of square that we can create using all of them at least once?  Include the area of the square in your password.</p>
+<hr><h4 id='primes'>primes</h4>
+<p>Primes are one of the most studied (and perhaps mysterious) topics studied under mathematics. Primes are natural numbers greater than 1 that have no positive divisors other than 1 and themselves. Prime Number Identification, Prime Factorization, Prime Patterns, Prime Number Operations and Prime Number Trivia can be some subtle ways to generate puzzles based on it.</p>
+<p id='conditionsContent'>Which number between 1 to 100 has its prime factors, when multiplied taken each of them only once, produces the highest product?</p>
+<p>The number is <span id='mark'>97</span>.</p>
+<h4 id='printers-devilry'>printers-devilry</h4>
+<p>Printers' Devilry is an old term used to describe typographical errors or mistakes that occur during the printing process. These errors can include misprints, misspellings, incorrect punctuation, or formatting issues. Various forms like: Error Detection, Typographical Anagrams, Historical Errors, Word Substitution and Print Error Challenge are some of these types of puzzles.</p>
+<p id='conditionsContent'>The old man sat on the beach, lost in thought. He gaathe distant horizon, where the sun was slowking.
+After identifying the deviled word, make the change and include both the changes, being joined together with a comma, in your password.</p>
+<p>The first change be <b>gazed at</b> and the second change is <b>slowly sinking</b>. Joining them with a comma, <span id='mark'>gazed at,slowly sinking</span> is the required solution.</p>
+<hr><h4 id='probability'>probability</h4>
+<p>Probability is a branch of mathematics that deals with the likelihood or chance of different outcomes occurring in a random event. It is often expressed as a number between 0 and 1, where 0 indicates an impossible event, and 1 indicates a certain event. One of the most loved tags for the math-enthausiasts, you can create puzzles like Probability Calculation, Expected Value, Conditional Probability, Probability Paradoxes and Decision-Making Scenarios etc.</p>
+<p id='conditionsContent'>You have a fair coin (equal probability of landing heads or tails). You flip the coin three times. What is the probability that you will get exactly two heads? Include the percentage (rounded off) in your password.</p>
+<p>Out of 8 possible outcomes, there are 3 chances of getting two heads exactly. The percentage being \(37.5\), is rounded to <span id='mark'>\(38\)</span> and then added to the password.</p>
+<hr><h4 id='psychology'>psychology</h4>
+<p>Psychology is the scientific study of the mind and behavior. It explores how people think, feel, and act, and investigates various aspects of human experiences, such as perception, cognition, emotions, personality, and mental health. Behavioral Scenarios, Perception Challenges, Cognitive Biases, Personality Tests and Emotional Intelligence Puzzles can a good pick for these sort of puzzles.</p>
+<p id='conditionsContent'>Some months have 30 days, and some months have 31 days. How many have 28?</p>
+<p>All months have 28 days in it, so the answer is <span id='mark'>12</span></p>
+<h2>Q</h2><hr><h4 id='quote'>quote</h4>
+<p>A quote is a repetition of someone else's statement or thoughts. Quote Completion, Quote Attribution, Scrambled Quotes, Hidden Message and Quotes with Context are some of the best ways to create puzzles based on quote. As an example:</p>
+<p id='conditionsContent'>"The only thing we have to fear is fear itself."-whose quote is this? Add the last name to your password.</p>
+<p>The quote is famously attributed to Franklin D. <span id='mark'>Roosevelt</span>, from his inaugural speech in 1933.</p>
+<h2>R</h2><hr><h4 id='real'>real</h4>
+<p>The term real refers to something that exists in reality, is genuine, or can be experienced directly through the senses.</p>
+<p id='conditionsContent'>You're shown three items: a shadow, a mirror image, and an object. Only one of these is "real" in the sense that it has a tangible form that can be touched. Which one is it?</p>
+<p>The thing is <span id='mark'>object</span>.</p>
+<hr><h4 id='rebus'>rebus</h4>
+<p>A rebus is a puzzle that uses pictures, symbols, letters, and words to represent phrases, sayings, or words. In rebus puzzles, visual elements are combined in creative ways to form a hidden message or phrase that the player needs to decipher. Visual Wordplay, Letter Placement, Sound-Alike Symbols, Hidden Messages and Puzzle Chains are some of the best kinds of puzzles based on this tag.</p>
+<img src="images/tagActivity/rebus.svg" style="width:200px"><br>
+<p id='conditionsContent'>The above concatenated image explains a soft-bodied beetles. What are they?</p>
+<p>A <span id='mark'>firefly</span> it is.</p>
+<hr><h4 id='rhyme'>rhyme</h4>
+<p>A rhyme is a repetition of similar sounds, usually at the end of lines in poems or songs. Rhymes are commonly used in poetry, music, and language games to create rhythm, enhance memory, and add a playful or lyrical quality to the text. Rhyme Matching, Rhyme Riddles, Missing Rhyme Fill-In, Rhyme Schemes and Rhyming Word Ladder</p>
+<p id='conditionsContent'> <span class='riddle'>I'm a tiny creature known to sting,<br>
+I rhyme with "bee" and have a nasty zing.</span>
+What am I?</p>
+<p>The animal that stings, rhyme with bee is <span id='mark'>flea</span>.</p>
+<hr><h4 id='riddle'>riddle</h4><p>A riddle is a type of puzzle in the form of a question, statement, or phrase that requires ingenuity and creative thinking to solve. Riddles often use metaphorical language, wordplay, or hidden meanings, challenging the solver to think outside the box. Classic Riddles, Wordplay Riddles, Logic Riddles, Visual Riddles and Situational Riddles</p>
+<p id='conditionsContent'><span class='riddle'>I'm not alive, but I grow;<br>
+I don't have lungs, but I need air;<br>
+I don't have a mouth, and I can drown.<br>
+What am I?</span></p>
+<p>It <span id='mark'>fire</span>. Check it out.</p>
+<h2>S</h2><hr><h4 id='science'>science</h4>
+<p>Science is the systematic study of the natural world through observation, experimentation, and analysis. It encompasses various branches, including physics, chemistry, biology, and earth sciences, each focusing on understanding different aspects of the universe, from the smallest particles to vast galaxies. Scientific Facts, Logic and Experimentation, Classification and Sorting, Cause and Effect, Visual Science Puzzles and Scientific Wordplay are some of the best types of puzzles made out of science tag.</p>
+<p id='conditionsContent'>You have four scientific processes explained below, arrange them in correct order of activity:
+<span class='riddle'>Condensation<br>Precipitation<br>Evaporation<br>Collection</span></p>
+<p>The processes are four stages of water cycle, arranged in the correct order, they become: <span id='mark'>Evaporation,Condensation,Precipitation,Collection</span></p>
+<hr><h4 id='scrabble'>scrabble</h4>
+<p>Scrabble is a word game where players use letter tiles to create words on a game board. Each letter has a point value, and players score by strategically placing their words on high-scoring spaces on the board. Though you cannot create a scrabble game by yourself but can try other options of this category of puzzle: Word Formation Challenges, Board Positioning Puzzles, Tile Rearrangement, Score Calculation, Vocabulary Tests, Crossword-like Scrabble Grids are some other sorts of puzzles you can pull out with. The best way is to add an image that has a scrabble environment set up to work with.</p>
+<hr><h4 id='slitherlink'>slitherlink</h4>
+<p>Slitherlink (also known as "Loop the Loop") is a logic puzzle played on a rectangular grid of dots. The goal is to connect the dots with lines to form a single continuous loop without crossings or branches. Numbers inside some cells indicate how many of the cell's edges are part of the loop. The challenge lies in using logic to determine the correct placement of lines while adhering to the given constraints.</p>
+<img src="images/tagActivity/slitherlink.svg" style="width: 200px;">
+<p>I do not know what kind of puzzle can be created from here, it lies within the creativity of you.</p>
+<hr><h4 id='sociology'>sociology</h4>
+<p>Sociology is the study of society, social relationships, and social institutions. For puzzles, you can consider topics like, Social Interaction Scenarios, Cultural Differences, Sociological Theories, Social Issues Quizzes, Group Dynamics and Historical Social Movements. As an example, a simple puzzle could be:</p>
+<p id='conditionsContent'>Imagine you are at a dinner party with people from various cultures. Match the following behaviors with the appropriate cultural context:
+<span class='riddle'>Removing shoes before entering the house<br>Giving a slight bow when greeting<br>Eating with your right hand only<br>Waiting to be served rather than taking food yourself<br></span>
+Arrange the countries in lexicographic, join them with a comma and add it your password.</p>
+<p>The answers are respectively, Japan, Middle East, India, Sweden. After being arranged lexicographically, we have <span id='mark'>india,japan,sweden</span>, since the third is not a country.</p>
+<hr><h4 id='sports'>sports</h4>
+<p>Based on different topics on sports around the world, this tag serves as a parent tag to different other sports tag like cricket, football, olympics, hockey, badminton, baseball or soccer. Use those tags as a child to this vast tag.</p>

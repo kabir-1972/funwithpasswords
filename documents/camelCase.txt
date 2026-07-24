@@ -1,0 +1,17 @@
+<div class='instructions'>
+<p>Camel case is a naming convention in which the first letter of the first word is lowercase, and the first letter of each subsequent word is capitalized, with no spaces or underscores between words. For example, 'funWithPasswords'.</p>
+<p>Snake case is a naming convention where words are separated by underscores (_), and all letters are typically lowercase. For example, 'fun_with_passwords'</p>
+<p>Camel case is a naming convention in which the first letter of each of the words is capitalized, with no spaces or underscores between words. For example, 'FunWithPasswords'.</p></div>
+<input type="checkbox" name="position" checked>&emsp;Camel Case<br>
+<input type="checkbox" name="position">&emsp;Snake Case<br>
+<input type="checkbox" name="position">&emsp;Pascal Case<br>
+<hr>
+<input type="checkbox" name="container" checked>&emsp;Cannot Contain the Case<br>
+<input type="checkbox" name="container">&emsp;Can Only Contain the Case<br>
+<h4>Input the words that cannot or [or needs to] be Cased.</h4>
+<p class="bordered-corners">A comma seperates the words. So, there must be a comma and the string cannot end with a comma.</p>
+<input placeholder="Input the words, seperated by a comma " value="fun,with,password" name="words">
+<h4 class="conditionPrompt">Condition Prompt</h4><hr>
+<p style="line-height: 25px;">Password <span id='mark'>cannot contain</span> the words <span id='mark'>fun, with, password</span> in <span id='mark'>camel case</span> formatting.</p>
+<br><br>
+<div class='buttons'><button class='applyConditionBtn' onclick="addCondition('camelCase')">Apply Condition</button></div>

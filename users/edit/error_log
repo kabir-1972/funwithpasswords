@@ -1,0 +1,75 @@
+[02-Jan-2025 11:08:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/4.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[02-Jan-2025 14:34:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/4.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[02-Jan-2025 16:48:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/4.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[02-Jan-2025 17:27:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/6.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[03-Jan-2025 02:41:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/6.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[03-Jan-2025 14:09:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/2.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[04-Jan-2025 00:20:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/6.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[04-Jan-2025 18:08:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/1.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[04-Jan-2025 22:22:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/5.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[06-Jan-2025 12:42:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/2.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[06-Jan-2025 13:34:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/5.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[06-Jan-2025 18:01:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/2.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[10-Jan-2025 07:11:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/5.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[10-Jan-2025 21:45:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/5.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16
+[11-Jan-2025 15:09:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method mysqli::execute_query() in /home/funwithp/public_html/users/userEditStyle.php:16
+Stack trace:
+#0 /home/funwithp/public_html/users/edit/5.php(3): require()
+#1 {main}
+  thrown in /home/funwithp/public_html/users/userEditStyle.php on line 16

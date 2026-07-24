@@ -1,0 +1,594 @@
+body{
+    font-family: Catamaran;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    
+    background-attachment: fixed;
+    background-image: /*url(img/site-background-image.svg?v=c0585d868bdd),*/
+    linear-gradient(to bottom, #fffed6 0, #bbba9e 270px, #2dbab4 900px);
+    overflow-x: hidden;
+}
+a:not([id="footerlinks"]){
+    text-decoration: none;
+    color:black;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: #171717;
+    z-index: 2;
+    position: fixed;
+    top: 0px;
+}
+
+.rightHeader {
+    flex: 0 0 30%;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+}
+.leftHeader{
+    flex: 0 0 22%;
+    margin-left: 10%;
+}
+.rightHeaderContent{
+    display: flex;
+}
+.rightHeaderLinks{
+    display: block;
+    padding:13px;
+    font-weight: 700;
+}
+
+.rightHeaderLinks:hover{
+    background: #000000;
+    
+}
+.middleHeader {
+    flex: 0 0 30%;}
+
+.headerImages {
+    display: flex;
+    gap: 10px;
+}
+
+img {
+    display: block;
+}
+.logo-svg{
+    max-width: 3.5vh;
+    padding: 10px;
+}
+
+.header-svg{
+    max-width: 20vh;
+}
+.bunchOfSections{
+    display: flex;
+    min-height: 82vh;
+    margin-top: 100px;
+}
+
+.leftSection{
+    float: left;
+    flex:2;
+    max-width: 300px;
+    padding-right: 0;
+
+}
+.leftSection a{
+    display: block;
+    padding: 5px 5px;
+    margin-left: 30px;
+    font-size: 13px;
+    border-radius: 5px 0 0 5px;
+}
+.leftSection #active{
+    background: #E5EAE3;
+    font-weight: 600;
+}
+
+.leftSection a:hover{
+    background: #E5EAE3;
+
+}
+.leftSectionNavigationBar{
+    position: fixed;
+    width: 200px;
+    margin-left: 100px;
+}
+
+.leftSectionPuzzleControls p{
+    font-size: 14px;
+}
+
+.middleSection{
+    border-radius: 5px 5px 0 0;
+    flex: 3;
+    max-width: 60%;
+    background: white;
+}
+.middleSectionContent{
+    width:90%;
+    margin: auto;
+}
+.middleSectionContent p:not(.title):not(.heading):not(.subtitle):not(.smallText):not(.xpTrackPara){
+    font-size: 15px;
+}
+
+.middleSection input:not([type="checkbox"]):not(.imageClass input):not([name="tags"]) {
+    border:none;
+    border-bottom: solid 1px sienna;
+    outline: none;
+    padding: 5px 15px;
+    width: 80%;
+    background-color: aliceblue;
+    font-family: Catamaran;
+    font-size: 14px;
+    line-height: 20px;
+}
+.left i{
+    color:white;
+}
+.left i:hover{
+    color:cyan;
+}
+.leftSectionBtn img {
+    cursor: pointer;
+    display: none;
+}
+
+.closeBtn{
+    padding: 0px 4px;
+    background: rgb(255, 76, 76);
+    font-family: "Font Awesome 6 Free";
+    font-size: 25px;
+    margin: 10px 0px;
+    float: right;
+    display: none;
+}
+.closeBtn:hover{
+    cursor: pointer;
+}
+.middleSectionContent h2{margin-bottom: 5px;}
+
+#number{font-family: Lato;}
+
+h4{
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-weight: 800;
+    font-size: 16px;
+    color:darkslategray;
+
+}
+
+#conditionsContent{
+    background: lightcyan;
+    margin: auto;
+    max-width: 450px;
+    width:95%;
+    padding: 0px 10px;
+}
+
+.middleSectionContent a{
+    color:cadetblue;
+    font-weight: 600;
+    word-break: break-all;
+}
+
+#mark{
+    background: lightpink;
+    padding: 0 3px;
+    border-radius: 3px;
+}
+.riddle{
+    display: block; margin:auto;max-width:fit-content;text-align:center;
+}
+.middleSection svg:not(.introDivRight svg){
+    display: block;
+    margin: auto;
+    width: 300px;
+}
+
+.tag{
+    font-weight: 800;
+    font-size: 12px;
+    padding: 3px 5px;
+    background: #BEE1F3;
+    border-radius: 5px;
+    color: navy;
+    width:fit-content;
+    white-space: nowrap;
+}
+
+.leftLinks{
+    display: flex;
+}
+.leftLinks span{
+    margin: 0 5px;
+}
+.fa-solid,.fa-regular{
+    width:14px;
+}
+
+.title{
+    margin-top: 50px;
+    text-align: center;
+    font-size: 40px;
+    line-height: 55px;
+    font-weight: 800;
+    color:#313942;
+}
+.heading{
+    font-size: 15px;
+    text-align: center;
+}
+.subtitle{
+    margin-top: 30px;
+    text-align: center;
+    font-size: 25px;
+    font-variation-settings: "slnt" 0, "wght" 800;
+    font-family: catamaran;
+    color:#313942;
+}
+.introDiv{
+    display: flex;
+    gap: 20px;
+}
+.introDivLeft{
+    flex: 1.2;
+}
+
+.introDivRight{
+    flex: 1;
+    display: flex;
+    gap: 20px;
+    overflow-x: hidden;
+    border: solid 1px grey;
+    padding: 10px;
+    border-right: none;
+    border-radius: 10px 0 0 10px;
+}
+
+.imageTrack{
+    display: flex;
+    flex-direction: column;
+    margin: 20px auto ;
+    gap:30px;
+    max-width: fit-content;
+}
+.topImageTrack,.btmImageTrack{
+    display: flex;
+    gap:20px;
+    align-items: center;
+}
+.imageTrackText{
+    color: #313942;
+    font-weight: 800;
+    font-size: 22px;
+}
+.textTrack{
+    display: flex;
+    gap:15px;
+}
+.textTrack div{
+    width: 50%;
+}
+.textTrack2{
+    display: flex;
+    gap:10px
+}
+.textTrack2 div:first-child{
+    flex:3;
+}
+.textTrack2 div:nth-child(2){
+    flex:2;
+    align-self: center;
+    justify-content: center;
+}
+.para{
+    width:80%
+}
+.smallText{
+    font-size: 14px;
+}
+.xpTrack{
+    font-size: 14px;
+    display: flex;
+    gap:10px;
+}
+
+.xpTrack span:not(.achievementSpan):not(.alignCenter){
+    font-size: 16px;
+    font-family: Lato;
+    margin: auto;
+    display: block;
+    max-width: fit-content;
+}
+.xpTrack span{color:green;}
+
+.profile{
+    flex:4;
+}
+
+.xpTrack span.red{color:red}
+
+.xpTrackPara{
+    text-align: center;
+    line-height: 18px;
+    font-size: 12px;
+    font-weight: 800;
+    color: #00A79D;
+}
+
+.xpWrapper img{
+    width: 20px;
+    margin: 5px auto;
+}
+.alignCenter{
+    width: fit-content;
+    display: block;
+    margin: auto;
+}
+.privilege{
+    max-width: fit-content;
+    margin: auto;
+    text-align: center;
+}
+table{
+    border-collapse: collapse;
+}
+td{
+    padding: 4px 10px;
+    font-size: 14px;
+}
+td:first-child{
+    border-right: solid 1px black;
+}
+td:first-child:not(.titleTable){
+    font-family: Lato;
+}
+th{
+    color: cadetblue;
+    background: lightcyan;
+    font-weight: 800;
+    font-size: 15px;
+    padding: 4px 10px;
+}
+th:first-child{
+    border-right: solid 1px black;
+}
+tr:nth-child(odd) {
+    background-color: #d1d1d1;
+}
+
+tr:nth-child(even) {
+    background-color: #ffffff;
+}
+.badges{
+    display: flex;
+    flex-direction: column;
+    flex:3;
+    justify-content: center;
+    gap:5px;
+    margin-bottom: 10px;
+}
+.achievements{
+    display: flex;
+    gap:10px;
+}
+.achievements div:first-child:not(.badges div){
+    flex:4;
+}
+.badgeInfo{
+    display: flex;
+    gap:10px;
+    font-size: 14px;
+    margin-top: 3px;
+    align-items: center;
+}
+.badgeInfo img{
+    width:12px!important
+}
+.achieveTitle{
+    display: flex;
+}
+.achieveTitle div{
+    flex:1;
+    text-align: center;
+    padding: 5px;
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 18px;
+    color: #373737;
+}
+.achieveTitle div:nth-child(2){
+    border-left: solid 1px black;
+    border-right: solid 1px black;
+}
+.active{
+    background: aliceblue;
+}
+.achieveTitleName{
+    margin-left: 30px;
+    font-weight: 800;
+    color: saddlebrown;
+}
+.achieveContent{
+    border-radius: 5px;
+    margin: 10px 0;
+    padding: 3px 0;
+    background: beige;
+}
+.achieveContent hr{
+    margin-left: 30px;
+    border: solid 1px grey;
+    margin-top: -6px;
+    width: 80%;
+}
+.achieveBody{
+    margin-left: 30px;
+    display: flex;
+    gap:10px;
+    font-weight: 500;
+}
+
+.badges #number{
+    font-size: 13px;
+    font-weight: 600;
+}
+.achieveBody div:first-child{
+    flex:5;
+}
+.achieveBody div:nth-child(2){
+    flex:8;
+}
+.achieveBody div:nth-child(3){
+    flex:2;
+}
+.achieveBody div:nth-child(3) img:not(.badgeInfo img){
+    width: 80%!important;
+    max-width: 50px;
+}
+.starSpan{
+    display: flex;
+    gap:5px;
+}
+.profileImage{
+    flex:3;
+}
+.profileImage img{
+    width:60px!important;
+    margin: auto!important;
+}
+.profileContent{
+    display: flex;
+    padding: 0 10px;
+    max-width: fit-content;
+    border-radius: 5px;
+    background: aliceblue;
+    gap: 40px;
+    margin: auto;
+}
+
+.profileBadges{
+    display: flex;
+    gap:5px;
+    font-variation-settings: "slnt" 0, "wght" 800;
+    color:#313942;
+}
+.profileBadges img{
+    width:12px;
+}
+.profileBadges div{
+    align-items: center;
+    gap: 5px;
+    display: flex;
+}
+.profileData p{
+    margin:0;
+    font-variation-settings: "slnt" 0, "wght" 800;
+    color:#313942;
+}
+.xpWrapper{
+    display: flex;
+    gap:15px;
+}
+.profileImageInPuzzle{
+    width: 60px;
+    display: flex;
+}
+
+.numberOfAchievements{
+    margin: 20px 30px 20px auto;
+    display: flex;
+    font-weight: 600;
+    max-width: fit-content;
+    color: #313942;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.numberOfAchievements>#number{
+    font-size: 13.5px;
+    color: blueviolet;
+}
+
+.middleRightSection{
+    min-width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    align-self: flex-start;
+    margin-top: 50px;
+}
+
+.profile{
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.puzzleOptions{
+    display: flex;
+    min-width: 30%;
+    font-size: 12px;
+    gap: 10px;
+    opacity: 1;
+    align-items: center;
+}
+
+.puzzleBody .description{
+    font-size: 13px!important;
+    width: 280px;
+}
+
+.userComment {
+    display: flex;
+    gap: 10px;
+    border-top: solid 1px lightslategray;
+    padding: 3px;
+}
+
+.commentArea {
+    font-size: 12px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.cmntVoteFlag {
+    display: flex;
+    flex-direction: column;
+}
+
+.cmntVoteFlag button {
+    padding: 0;
+    border: 0;
+    background: transparent;
+}
+
+.cmntVoteFlag path {
+    fill: #31394250;
+}
+
+.addCommentSpan {
+    color: navy;
+    display: inline-block;
+    font-size: 12px!important;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.leftSection a{
+    display: flex;
+    gap: 10px;
+}
+.leftSection svg{
+    position: relative;
+    top: -1.5px;
+}

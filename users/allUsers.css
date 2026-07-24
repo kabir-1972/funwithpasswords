@@ -1,0 +1,390 @@
+body{
+    font-family: Catamaran;
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+}
+a:not([id="footerlinks"]){
+    text-decoration: none;
+    color:black;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: #171717;
+    z-index: 2;
+    position: fixed;
+    top: 0;
+}
+
+.rightHeader {
+    flex: 0 0 30%;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 50px;
+}
+.leftHeader{
+    flex: 0 0 22%;
+    margin-left: 10%;
+}
+.rightHeaderContent{
+    display: flex;
+    font-weight: 700;
+}
+.rightHeaderLinks{
+    display: block;
+    padding:13px
+}
+
+.rightHeaderLinks:hover{
+    background: #000000;
+    
+}
+.middleHeader {
+    flex: 0 0 30%;}
+
+.headerImages {
+    display: flex;
+    gap: 10px;
+}
+
+img {
+    display: block;
+}
+.logo-svg{
+    max-width: 3.5vh;
+    padding: 10px;
+}
+
+.header-svg{
+    max-width: 20vh;
+}
+.bunchOfSections{
+    display: flex;
+    min-height: 100vh;
+    margin-top: 100px;
+    position: relative;
+    background: white;
+}
+
+.leftSection{
+    float: left;
+    flex:2;
+    padding: 30px;
+    max-width: 200px;
+    padding-right: 0;
+    background: white;
+
+}
+.leftSection a{
+    margin-top: 3px;
+    display: block;
+    padding: 3px 0px;
+    margin-left: 30px;
+    font-size: 13px;
+    border-radius: 5px 0 0 5px;
+}
+.leftSection #active{
+    background: antiquewhite;
+    font-weight: 600;
+}
+
+.leftSection a:hover{
+    background: antiquewhite;
+}
+
+.leftSectionPuzzleControls p{
+    font-size: 14px;
+}
+
+.middleSection{
+    border-left:solid 1px darkcyan;
+    border-top: solid 1px darkcyan;
+    border-right:solid 1px darkcyan;
+    flex: 3;
+    overflow-x: hidden;
+}
+
+.middleSectionContent{
+    width: 95%;
+    margin: auto;
+}
+.middleSectionContent p{
+    font-size: 14px;
+    margin-top: -10px;
+}
+
+.imageClass input{
+    font-family: Catamaran;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.imageClass button{
+    font-family: Catamaran;
+    float:right;
+    outline: none;
+    border:solid 1px black;
+    border-radius: 3px;
+    padding: 2px 5px;
+}
+
+.imageClass button:hover{
+    cursor:pointer;
+    background: aliceblue;
+    outline: none;
+
+}
+
+.lowermiddleSectionContent{
+    font-size: 14px;
+    width:90%;
+    margin: auto;
+    position: relative;
+    left:0;
+    padding-top: 10px;
+}
+
+.spinner {
+    border: 3px solid lightblue;
+    border-top: solid 3px darkslategrey;
+    border-radius: 50% !important;
+    width: 25px!important;
+    height: 25px;
+    animation: spin 1s linear infinite;
+    padding: 0;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.rightSectionContent{
+    width:98%;
+    margin: auto;
+}
+
+.rightSection{
+    max-width: 360px;
+    font-size: 14px;
+    background: #e5f2fd;
+}
+
+.rightSectionBody{
+    padding: 0 3px;
+    border: solid 1px #e5f2fd;
+}
+
+.rightSectionBody h2{
+    color: #313942;
+    font-weight: 800;
+    width: fit-content;
+    margin: 10px auto;
+}
+
+.rightSectionBody p{
+    font-size: 12.5px;
+}
+
+#number{font-family: Lato;}
+
+.instructionPanel{
+    max-width: fit-content;
+    margin: auto;
+    font-size: 13px;
+    background: lavender;
+    padding: 0 50px;
+}
+
+#footerlinks a{
+    color:antiquewhite;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.left i{
+    color:white;
+}
+.left i:hover{
+    color:cyan;
+}
+.leftSectionBtn img,.rightSectionBtn img{
+    cursor: pointer;
+    display: none;
+}
+
+.closeBtn{
+    padding: 0px 4px;
+    background: rgb(37 146 223);
+    font-family: "Font Awesome 6 Free";
+    font-size: 25px;
+    margin: 10px 0px;
+    float: right;
+    display: none;
+}
+.closeBtn:hover{
+    cursor: pointer;
+}
+
+.rightSectionContent .closeBtn{
+    float:left;
+}
+
+h4{
+    font-size: 17px;
+    font-weight: 800;
+}
+.rightSection img{
+    width: 100px;
+    margin: auto;
+}
+.rightSection h1{
+    color: #313942;
+    text-align: right;
+    margin-right: 10px;
+}
+.middleSection hr{
+    border-top: solid 1px black;
+}
+.middleSectionContent h1{
+    text-align: right;
+    color: #313942;
+    margin-bottom: 0px;
+}
+
+
+.navButtons{
+    display: flex;
+    margin: 10px 10px;
+    gap: 5px;
+    float: right;
+    margin-left: auto;
+    max-width: fit-content;
+}
+.navButtons button{
+    border: solid 1px gray;
+    border-radius: 3px;
+    font-size: 10px;
+    display: block;
+    max-width: fit-content;
+    font-family: Lato;
+    padding: 4px 8px;
+}
+
+.navButtons button:hover{
+    cursor: pointer;
+}
+
+.navButtons button.active{
+    background: salmon;
+    border: solid 1px salmon;
+    color:white
+}
+.list,.accessoryData{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.list{
+    background: aliceblue;
+    padding: 5px;
+    width: 100%;
+    margin: 5px 0;
+}
+
+.list img{
+    width: 40px;
+}
+
+.badged{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.data:not(.badges){
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    text-align: center;
+}
+
+.accessoryData{
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+.position{
+    width: 40px;
+    text-align: center;
+}
+
+.name{
+    width: 25%;
+    overflow-y: hidden;
+    overflow-x: auto;
+    text-align: center;
+    font-weight: 800;
+    font-size: 16px;
+}
+.smallImage{
+    width: 12px!important;
+    margin: 5px auto;
+}
+.list #number{
+    font-weight: 600;
+}
+.badges{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.criteria{
+    width: fit-content;
+    margin: 10px 10px 10px auto;
+    display: flex;
+    font-size: 12px;
+    gap: 10px;
+}
+
+.criteria div{
+    padding: 2px 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.activeTab{
+    background: #ff69b485;
+}
+
+.leftlinks{
+    display: flex;
+}
+.leftlinks span{
+    margin: 0 5px;
+}
+
+.listOfUsers::-webkit-scrollbar {
+    width: 100%;
+    height: 12px
+  }
+  
+.listOfUsers::-webkit-scrollbar-track {
+    background-color: #f0f0f0;
+    border-radius: 6px;
+  }
+  
+.listOfUsers::-webkit-scrollbar-thumb {
+    background-color: darkcyan;
+    border-radius: 6px;
+    border: 2px solid #f0f0f0;
+  }
+  
+.listOfUsers::-webkit-scrollbar-thumb:hover {
+    background-color: #015454;
+}

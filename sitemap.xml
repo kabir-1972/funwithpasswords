@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>https://funwithpasswords.com/</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/account</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/create-a-puzzle</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/solve-puzzles</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/tour</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/about</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/contact</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/terms</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/cookie-policy</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/privacy-policy</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/tags</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/all-puzzles</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://funwithpasswords.com/users/all-users</loc>
+  <lastmod>2024-11-12T15:34:32+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+</urlset>

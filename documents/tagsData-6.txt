@@ -1,0 +1,105 @@
+<h4 id='steganography'>steganography</h4>
+<p>Steganography is the practice of concealing messages or information within other non-suspicious data, such as images, audio files, or text. The goal is to hide the existence of the message rather than to encrypt it. Unlike encryption, which makes data unreadable without a key, steganography aims to make the presence of the hidden information undetectable. There can be Image-Based Steganography, Text-Based Steganography, Audio-Based Steganography, Visual Clues, Interactive Puzzles and Code Decryption etc. puzzles based on steganography. As an example, I can show:</p>
+<p id='conditionsContent'><span class='riddle'>Gur svefg pbhagel gb trg vaqrcraqrapr va 1947</span>Include the answer to this text in your password.</p>
+<p>If you rot13 this text, you get The first country to get independence in 1947. The answer is <span id='mark'>Pakistan</span></p>
+<hr><h4 id='story'>story</h4>
+<p>Story is a narrative that describes a sequence of events, often involving characters, settings, and conflicts, which unfold over time. Story-Based Riddles, Character Identification, Plot Sequencing, Fill-in-the-Blanks, Story Anagrams, Thematic Crosswords and Mystery Solving might be some of the best fits. If I carry on to generate an example:</p>
+<p id='conditionsContent'>
+Instructions: Arrange the following events from the story of the film <b>Charlie and the Chocolate Factory</b> in the correct order:<br>
+<span class='riddle'>
+1. Finally, the only boy who remains, Charlie Bucket, ultimately inherits the chocolate factory.<br>
+2. Augustus Gloop, a chocolate lover, surrendered to his greed and made himself eliminated almost at the beginning of the trip.<br>
+3. Willy Wonka decided to invite five children to his factory for a surprise.<br>
+4. Five lucky winners were found and with their parents attended the factory on due time in a cold winter morning.<br>
+5. He printed five golden tickets, randomly distributed in all of his chocolate bars and send those bars worldwide.<br>
+6. Veruca Salt, a spoiled, demanding girl who throws tantrums to get whatever she wants, also leads herself to an early elimination.<br>
+7. Wonka welcomed them with a warmly greeting and started showing them the factory.<br>
+8. Mike Teavee, a hyperactive boy obsessed with television who gets shrunk to a few inches tall after trying a teleportation device, also misses the special prize.<br>
+9. Violet Beauregarde, an ambitious and competitive girl who chews an experimental gum, turns accidentally into a giant blueberry.<br></span>Add the correctly sequenced number concatenated, in your password.</p>
+<p>If you have seen the film, the order is obviously <span id='mark'>354729681</span>, the password needs to have it.</p>
+<hr><h4 id='symbols'>symbols</h4>
+<p>Symbols are visual representations, signs, or characters that stand for or represent something else, often conveying complex ideas, concepts, or information in a simple form. Symbol Decoding: Symbol Matching, Logic Symbols Puzzles, Symbol Sequences, Cultural Symbols, Mathematical Symbols and Visual Symbols are some sorts of puzzle like this. If I say:</p>
+<img src="images/tagActivity/symbols.svg" style="width:250px"><br>
+<p id='conditionsContent'>The above addition is almost similar to that of alphametics, find an unique solution and add the sum of this addition to your password.</p>
+<p>One of the unique sum of this addition is <span id='mark'>3794</span>. If you find any more, contact me through the <a href="conrtact.php">contact</a> page.</p>
+<h2>T</h2>
+<hr><h4 id='technology'>technology</h4>
+<p>Technology refers to the application of scientific knowledge for practical purposes, especially in industry. Tech Trivia, Programming Challenges, Cryptography Puzzles, Device Identification, Tech Innovations and AI and Robotics can be some of the very best puzzle-types of this category.</p>
+<p id='conditionsContent'>
+<b>Match each device with its correct description, input the order in your password:</b><br>
+A wearable device that tracks physical activity and health metrics.<br>
+A compact device used for reading digital books.<br>
+A voice-activated assistant that controls smart home devices.<br>
+A handheld console used for gaming on the go.<br>
+A small computer that plugs into a TV, turning it into a smart device.<br>
+The devices are: e-Reader, Smart Speaker, Fitness Tracker, Streaming Stick, Handheld Gaming Console</p>
+<p>The order be <span id='mark'>cabed</span>, that needs to be set in the password.</p>
+<hr><h4 id='tennis'>tennis</h4>
+<p>Tennis is a racket sport played either individually against a single opponent (singles) or between two teams of two players each (doubles). Here is what a puzzle can be like:</p>
+<p id='conditionsContent'>
+Situation: You're watching a tennis match, and the score is 40-40, also known as "deuce." Your favorite player serves an ace, and the next point is won by their opponent. What is the score now?<br>
+Options: Advantage Server<br>Advantage Receiver<br>40-40 (Deuce)<br>Game Server<br>
+Add the option to your password as it is.</p>
+<p>As it would seem, the answer is <span id='mark'>Advantage Receiver</span>, that needs to be in the password.</p>
+<hr><h4 id='time'>time</h4>
+<p>Time Calculation Puzzles, Clock Puzzles, Time Riddles, Timeline Arrangements and Logic Puzzles with Time Constraints can be some of the best types of puzzles you can create based on time. As I can show:</p>
+<p id='conditionsContent'>A clock is currently showing time 2:15 and another 5:45. The first one gains 10 minutes every hour while the other one loses 5 minutes. After what amount of minutes, will the clock show the same time?</p>
+<p>After each hour, the time difference reduces by 15 minutes. Initially, they were seperated by 210 minutes, so they need a total of 14 hours or <span id='mark'>840</span> minutes to show the same time, which is 4:00.</p>
+<hr><h4 id='tours-and-travels'>tours and travels</h4>
+<p>Tours and Travels involve organizing, planning, and managing trips for leisure, business, or other purposes. This can include exploring new destinations, experiencing different cultures, sightseeing, and engaging in various travel activities. Destination Trivia, Itinerary Planning, Packing Challenges:, Language and Currency Match, Travel Safety Scenarios and Historical Travel Routes might be some puzzles that you can create on this field.</p>
+<p id='conditionsContent'>
+Guess the place (city, country or anything that fits best here)
+<span class='riddle'> I'm a city of canals, with bridges galore,<br>Gondolas glide by, tourists explore.<br>Art and romance fill every street,<br>A famous carnival where masked faces meet.</span>Where am I?</p><p>Need to include the word <span id='mark'>venice</span> in your password.</p>
+<hr><h4 id='trigonometry'>trigonometry</h4><p>
+Trigonometry is a branch of mathematics that studies the relationships between the angles and sides of triangles, especially right-angled triangles. Angle Calculation Puzzles, Real-World Applications, Graphing Trig Functions and Inverse Trigonometric Puzzles can be some sort of puzzle you can try regarding trigonometry.</p>
+<p id='conditionsContent'>A person standing \(20\) meters away from the base of a tower observes the top of the tower at an angle of elevation of 45°. Include the height of the tower in your password.</p>
+<p>Any simple calculation says the height of the tower is <span id='mark'>\(20\)</span> meters.</p>
+<hr><h4 id='twisty-puzzles'>twisty-puzzles</h4>
+<p>Twisty Puzzles are mechanical puzzles that involve rotating parts, typically layers or segments, to achieve a specific configuration or solve a pattern. Pattern Challenges, Solving Algorithms, Timed Challenges, Scramble and Solve, Puzzle Creation and Virtual Twist Puzzles can be some of the very best kinds of puzzles based on this.</p>
+<h2>V</h2>
+<hr><h4 id='video-games'>video-games</h4>
+<p>Video Games are interactive digital or electronic games played on various platforms, such as consoles, computers, smartphones, or virtual reality systems. Game-Themed Riddles, Logic Puzzles with Game Mechanics, Identify the Game from Clues, Character Matchups, Sequence Puzzles, Level Design Puzzles and Pixel Art Puzzles</p>
+<p id='conditionsContent'>
+Solve the riddle about a game character and add that to your password.
+<span class='riddle'>I jump on bricks and squash my foes,<br>In a land of pipes where a red hat shows.<br>My quest for a princess never ends,<br>With a brother, a dinosaur, and some mushroom friends.<br>Who am I?</span></p>
+<p>As you can guess, the answer is <span id='mark'>mario</span>.</p>
+<hr><h4 id='visual'>visual</h4>
+<p>Visual Puzzles are puzzles that rely on imagery, spatial reasoning, or visual perception rather than text-based clues. These puzzles challenge players to identify patterns, spot differences, interpret images, or manipulate visuals to solve a problem.</p>
+<hr><h4 id='volleyball'>volleyball</h4>
+<p>Volleyball is a team sport where two teams of six players are separated by a net. The objective is to score points by grounding the ball on the opponent's side of the court or by forcing the opposing team into errors. Rule-Based Questions, Player Roles, Scoring Challenges, Tournaments and Teams, Action Sequences and Beach vs. Indoor Volleyball might be some sort of puzzles madee on these.</p>
+<p id='conditionsContent'>
+Situation: Your team is down by one point in the final set, and it's match point for the opponents. Your libero passes the ball perfectly to the setter. What is the best strategic play?<br>Options:<span class='riddle'>Set the ball to the outside hitter for a high, powerful spike.<br>Set a quick attack to the middle blocker.<br>Dump the ball over the net unexpectedly.<br>Set the ball to the back-row hitter.</span>
+Add the vowels of the option directly to your password, with proper repetation.</p>
+<p>The answer is <b>Set the ball to the outside hitter for a high, powerful spike</b>. The vowels are <span id='mark'>eeaoeouieieoai</span>, that is to be added in the password.</p>
+<h2>W</h2>
+<hr><h4 id='weighing'>weighing</h4>
+<p>
+
+</p>
+<hr><h4 id='word'>word</h4>
+<p>It is generally used a parent tag to encapsulate other child tags as the following tags.</p>
+<hr><h4 id='word-ladder'>word-ladder</h4>
+<p>Word Ladder is a type of puzzle invented by Lewis Carroll in which players transform one word into another by changing one letter at a time, with each intermediate step being a valid word. The goal is to reach the target word in the fewest possible steps, maintaining a logical sequence of transformations. Classic Word Transformation, Themed Ladders, Timed Challenges, Minimal Steps, Clue-Based Word Ladder and Reverse Ladders are some of the best ways to create this types of passwords.</p>
+<p id='conditionsContent'>Change the word COLD to WARM as per the rules of word ladder. What is the minimum number of steps required? Add the number, written in words, to your password.</p>
+<p>The step can be: COLD → CORD → CARD → WARD → WARM, a total of <span id='mark'>five</span> steps.</p>
+<hr><h4 id='word-problem'>word-problem</h4>
+<p>Word Problems are mathematical problems presented in a narrative form, where the goal is to translate a real-world situation or description into mathematical operations and solve it. They often involve scenarios that require applying arithmetic, algebra, geometry, or other mathematical concepts to find a solution. Real-World Scenarios, Complex Problem Solving, Themed Word Problems, Logic-Based Word Problems and Time-Limited Challenges are some good-starts regarding this types of puzzles.</p>
+<p id='conditionsContent'>When I was 7 years old, my younger brother has half of my age and my older brother was 3 and half times of my age. My older brother died when we was 50. 7 years from that incident, my younger brother died too. How many years have my younger brother lived?</p>
+<p>Seems easy, the answer is <span id='mark'>391</span> months.</p>
+<hr><h4 id='word-square'>word-square</h4><p>
+A Word Square is a grid of letters arranged in such a way that the words read the same vertically and horizontally. Each row and column form valid words of the same length, making the puzzle challenging and satisfying as it tests vocabulary and spatial reasoning. Standard Word Square, Themed Word Square, Missing Letters, Clue-Based Word Squares, Reversed Word Squares and Multi-Language Word Squares might be of these types of puzzles based on this tag.
+</p>
+<hr><h4 id='wordle'>wordle</h4>
+<p>Wordle is a popular word puzzle game where players have six attempts to guess a hidden five-letter word. After each guess, the game provides feedback by coloring the letters: green if the letter is in the correct position, yellow if the letter is in the word but in the wrong position, and gray if the letter is not in the word at all. You can either add a wordle to the puzzle when you're eligible or create an image and attach to it.</p>
+<img src="images/tagActivity/wordle.svg" style="width:150px"><br>
+<p id='conditionsContent'>Guessing from the help of the image of the wordle, find out which word it is.</p>
+<p>A slight thinking shall help you to undestand, it is <span id='mark'>magic</span>.</p>
+<hr><h4 id='wordplay'>wordplay</h4>
+<p>Wordplay refers to the clever or witty use of words to create humor, puns, double meanings, or puzzles. It is infact a parent tag, that encapsulates much other tags as its child tags, like word-ladder, riddle, acrostic, steganography etc. Use this tag as an additional (but optional) tag to do so.</p>
+<h2>Z</h2>
+<hr><h4 id='zoology'>zoology</h4>
+<p>Zoology is the scientific study of animals, including their behavior, physiology, classification, and distribution.
+Animal Identification, Classification Challenges, Food Chain and Ecosystem Puzzles, Animal Behavior Riddles, Endangered Species Awareness, Cryptic Clues and Trivia and Facts can be some of the best ways to create puzzles based on zoology. As you can see:</p>
+<p id='conditionsContent'>Which classification group: Mammal, Bird, Reptile, Fish, Amphibian, or Insect has the highest number of animals from the following list?
+<span class='riddle'>Penguin<br>Frog<br>Butterfly<br>Elephant<br>Snake<br>Crocodile<br>Lizard<br>Ostrich<br>Salamander</span></p>
+<p>Mammal (1) (Elephant), Insect (1) (Butterfly), Reptile (3) (Crocodile, Lizard, Snake), Amphibian (2) (Salamander, Frog), Bird (2) (Penguin, Ostrich). So the word is <span id='mark'>reptile</span>, to be in the password.</p>

@@ -1,0 +1,2 @@
+[15-Nov-2024 15:30:33 UTC] PHP Warning:  file_get_contents(documents/footer.txt): Failed to open stream: No such file or directory in /home/funwithp/public_html/documents/index.php on line 81
+[15-Nov-2024 15:30:33 UTC] PHP Warning:  file_get_contents(documents/bottom-style.txt): Failed to open stream: No such file or directory in /home/funwithp/public_html/documents/index.php on line 82
